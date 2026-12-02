@@ -1,6 +1,7 @@
 ---
 import SkylineDusk from './SkylineDusk.astro';
 import Icon from './Icon.astro';
+import CopyAddress from './CopyAddress.astro';
 ---
 
 <section
@@ -16,14 +17,15 @@ import Icon from './Icon.astro';
 				Any technology problem, engineered to a solution you own.
 			</p>
 			<p class="mt-5 max-w-[30rem] text-lg leading-relaxed text-paper/85">
-				An engineering-led technology corporation in Saskatoon, Saskatchewan. Cloud, systems, security or a decision you’re stuck on: tell us what’s going on, we work it out with you, and every account stays in your name.
+				Led by <a href="#about" class="link-quiet font-semibold">Dilan Pauli, P.Eng.</a> Based in Saskatoon, working with businesses across Canada, remotely. Cloud, systems, security or a decision you’re stuck on: tell us what’s going on, we work it out with you, and every account stays in your name.
 			</p>
-			<div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+			<div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
 				<a class="btn-amber" href="mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technology%20Corp.">
 					Email us <Icon name="arrow" />
 				</a>
-				<p class="text-[0.95rem] text-mist">First conversation free · reply within 3 business days</p>
+				<CopyAddress address="info@paulitech.ca" />
 			</div>
+			<p class="mt-4 text-[0.95rem] text-mist"><span class="whitespace-nowrap">First conversation free</span> · <span class="whitespace-nowrap">reply within 3 business days</span></p>
 		</div>
 	</div>
 

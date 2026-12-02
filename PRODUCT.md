@@ -35,7 +35,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 
 - Every call to action is a `mailto:info@paulitech.ca` link with a subject line pre-filled for each offer. There are no booking widgets or forms.
 - **First-contact terms (confirmed):** the first conversation is free, and every inquiry gets a reply within 3 business days.
-- The engagement flow is: diagnostic conversation → fit check → transparent execution → on-call partner (retainer or ad-hoc advisory).
+- The engagement flow is: diagnostic conversation → fit check → transparent execution → on-call partner (ongoing support negotiated per client, or ad-hoc advisory).
 - Visitors are typically weighing a vendor bid, launching a new firm, or recovering from deliverability or DNS problems.
 
 ## Capabilities and Constraints
@@ -43,7 +43,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 - **Stack:** Astro 6 static site (`output: "static"`) with Tailwind CSS v4, deployed to GitHub Pages via `.github/workflows/astro.yaml`. It is currently one page (`src/pages/index.astro`) built from section components.
 - **Current offers:**
   - Digital Foundations launch
-  - Executive IT Retainer
+  - Ongoing IT support, negotiated per client (not a published offer)
   - Fractional CTO advisory (hourly)
   - Vendor/RFP review
   - Advanced Systems Architecture (scoped engagements)
@@ -51,7 +51,12 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 - **Scope-of-practice constraint:** under Saskatchewan's Engineering and Geoscience Professions Act, the practice offers systems architecture, software engineering and computer services, technical advisory, and cloud infrastructure consulting. It does **not** produce stamped public-safety engineering reports. Copy must not imply that it does.
 - **Undecided:**
   - All prices and the exact copy are provisional, following the recent positioning pivot.
-  - RideSignup's public URL and how it is presented have not been supplied.
+- **Confirmed terms (2026-12-02):**
+  - Prices are in CAD, plus applicable taxes.
+  - Price ranges are set by complexity and time involved.
+  - Most projects take 3 to 6 weeks.
+  - No urgent or after-hours contact path is offered.
+  - RideSignup's public URL is https://ridesignup.org.
   - The 3D printing offer is not live yet.
 
 ## Brand Commitments
@@ -66,7 +71,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
   - P.Eng., registered with APEGS
   - B.Sc. Computer Engineering, University of Saskatchewan
   - Founder bio in `src/components/FounderCredentials.astro`
-- **Product proof:** RideSignup, a SaaS the founder built and operates. Assets and URL are still to be supplied.
+- **Product proof:** RideSignup, a SaaS the founder built and operates. URL: https://ridesignup.org. Assets are still to be supplied.
 - **Founder headshot:** `src/assets/dilan-pauli.jpg`. Dilan in a slate blazer and black turtleneck, smiling, in a warmly lit office. Metadata stripped.
 - **Absent:** no testimonials, client logos, named clients, case studies, or metrics. Future work must not invent any of these.
 - **No final logo.** The footer hotlinks a `googleusercontent.com` placeholder image.

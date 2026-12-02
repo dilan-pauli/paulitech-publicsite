@@ -37,4 +37,4 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 ## Open decisions
 
-RideSignup URL and assets; final logo mark (wordmark only for now); retainer overage terms (not stated, do not invent).
+RideSignup URL and assets; final logo mark (wordmark only for now). Ongoing support is negotiated per client and has no published price.

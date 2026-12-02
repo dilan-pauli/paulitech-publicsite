@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import CopyAddress from './CopyAddress.astro';
 
 const address = 'info@paulitech.ca';
 const body = encodeURIComponent(
@@ -19,18 +20,7 @@ const mailto = `mailto:${address}?subject=${encodeURIComponent('Inquiry - Pauli 
 			<a class="btn-amber" href={mailto}>
 				<Icon name="mail" /> Email us
 			</a>
-			<div class="flex items-center gap-3">
-				<span class="text-lg text-paper">{address}</span>
-				<button
-					type="button"
-					class="copy-address inline-flex items-center gap-2 border border-rule px-3 py-2 text-[0.95rem] text-paper transition-colors hover:border-paper/60"
-					data-address={address}
-				>
-					<Icon name="copy" class="size-4" />
-					<span class="copy-label">Copy address</span>
-				</button>
-				<span class="sr-only" aria-live="polite" data-copy-status></span>
-			</div>
+			<CopyAddress address={address} class="text-lg" />
 		</div>
 	</div>
 </section>
@@ -41,23 +31,3 @@ const mailto = `mailto:${address}?subject=${encodeURIComponent('Inquiry - Pauli 
 	}
 </style>
 
-<script>
-	document.querySelectorAll<HTMLButtonElement>('.copy-address').forEach((btn) => {
-		const label = btn.querySelector('.copy-label');
-		const status = btn.parentElement?.querySelector('[data-copy-status]');
-		btn.addEventListener('click', async () => {
-			const address = btn.dataset.address ?? '';
-			try {
-				await navigator.clipboard.writeText(address);
-				if (label) label.textContent = 'Copied';
-				if (status) status.textContent = `${address} copied to clipboard`;
-			} catch {
-				if (label) label.textContent = 'Select and copy the address';
-				if (status) status.textContent = 'Copy failed. Select the address and copy it manually.';
-			}
-			setTimeout(() => {
-				if (label) label.textContent = 'Copy address';
-			}, 2500);
-		});
-	});
-</script>
