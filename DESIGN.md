@@ -52,6 +52,47 @@ typography:
     fontSize: "0.95rem"
     fontWeight: 400
     lineHeight: 1.625
+  display-tablet:
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "2.4rem"
+    fontWeight: 400
+    lineHeight: 1.12
+    letterSpacing: "0.04em"
+  headline-mobile:
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 400
+    lineHeight: 1.25
+    letterSpacing: "0.04em"
+  headline-contact:
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "2.1rem"
+    fontWeight: 400
+    lineHeight: 1.3
+    letterSpacing: "0.04em"
+  statement-mobile:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.6rem"
+    fontWeight: 600
+    lineHeight: 1.15
+    letterSpacing: "-0.015em"
+  price:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.65rem"
+    fontWeight: 600
+    lineHeight: 1.25
+  wordmark:
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "0.9rem"
+    fontWeight: 400
+    lineHeight: 1.25
+    letterSpacing: "0.04em"
+  numeral:
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "0.75rem"
+    fontWeight: 400
+    lineHeight: 1
+    letterSpacing: "0.04em"
 rounded:
   hairline: "2px"
 spacing:
