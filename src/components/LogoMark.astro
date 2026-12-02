@@ -1,0 +1,38 @@
+---
+interface Props {
+	class?: string;
+	/** The neon stripe is dropped where the mark is small enough for it to read as a smudge. */
+	neon?: boolean;
+}
+
+const { class: className, neon = true } = Astro.props;
+---
+
+<svg class={className} viewBox="20 12 60 75" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+	<g fill="#ede7dc">
+		<path d="M22 68V43l7-1v26z" />
+		<path d="M32 68V31l5.5-1.5V68z" />
+		<path d="M43 68V17l7-2v53z" />
+		<path d="M54.5 68V28l5 2v38z" />
+		<path d="M61.5 68V37l6.5 1.5V68z" />
+		<path d="M71 68V48.5h7V68z" />
+		<rect x="22" y="70.5" width="56" height="2.6" />
+		<rect x="22" y="83.3" width="9.5" height="1.9" />
+		<rect x="68.5" y="83.3" width="9.5" height="1.9" />
+		<rect x="29.3" y="73" width="1.6" height="10.4" />
+		<rect x="69.1" y="73" width="1.6" height="10.4" />
+	</g>
+	<g stroke="#ede7dc" stroke-linecap="butt">
+		<path d="M31.5 85.2C36 71 64 71 68.5 85.2" stroke-width="2.4" />
+		<path d="M23 73.5l6.5 9.5M77 73.5l-6.5 9.5" stroke-width="1.6" />
+		<path d="M31 73l4.6 5.4M69 73l-4.6 5.4" stroke-width="1.4" />
+	</g>
+	<g fill="#ffb45c">
+		<rect x="44.4" y="19.6" width="1.7" height="2.3" />
+		<rect x="47.2" y="19" width="1.7" height="2.3" />
+		<rect x="44.4" y="23.4" width="1.7" height="2.3" />
+		<rect x="47.2" y="26.6" width="1.7" height="2.3" />
+		<rect x="47.2" y="30.4" width="1.7" height="2.3" />
+	</g>
+	{neon && <rect x="39.3" y="30" width="1.7" height="38" fill="#ff3b4e" />}
+</svg>

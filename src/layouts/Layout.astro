@@ -25,7 +25,8 @@ const ogImage = Astro.site ? new URL(`${base}/og.png`, Astro.site).href : undefi
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		<link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
-		<link rel="icon" type="image/x-icon" href={`${base}/favicon.ico`} />
+		<link rel="icon" href={`${base}/favicon.ico`} sizes="48x48" />
+		<link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
 		<meta name="theme-color" content="#0a0d13" />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />

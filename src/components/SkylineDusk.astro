@@ -131,14 +131,21 @@ const trusses = spans.map(({ x0, x1 }) => {
 
 const deckLamps = Array.from({ length: 36 }, (_, i) => -20 + i * 48);
 
-const neonXs = [1074, 1100, 1132, 1166, 1198];
-const neon = [
-	{ x: 1074, y0: 250, y1: 360 },
-	{ x: 1100, y0: 286, y1: 404 },
-	{ x: 1132, y0: 236, y1: 330 },
-	{ x: 1166, y0: 300, y1: 410 },
-	{ x: 1198, y0: 262, y1: 372 },
-];
+// Staggered neon dashes across the glass tower's facade, crown to podium. Own seed so the windows and
+// reflections (drawn from `rand`) stay unchanged when this pattern is tuned.
+const neonRand = mulberry32(1987);
+const neonXs = Array.from({ length: 6 }, (_, i) => 1072 + i * 29);
+const neon = neonXs.flatMap((x) => {
+	const roof = x > 1086 && x < 1204 ? 34 : 62;
+	const out: { x: number; y0: number; y1: number }[] = [];
+	let y = roof + 6 + neonRand() * 70;
+	while (y < 410) {
+		const len = 36 + neonRand() * 120;
+		out.push({ x, y0: Math.round(y), y1: Math.round(Math.min(y + len, 428)) });
+		y += len + 34 + neonRand() * 80;
+	}
+	return out;
+});
 
 // Broken ripple dashes under each lit facade; they fade and thin with distance from the bank.
 const reflectionSources = [
@@ -238,7 +245,7 @@ const neonRipples = neonXs.flatMap((x) => {
 		)}
 	</g>
 
-	<g stroke="#ff3b4e" stroke-width="2.5" stroke-linecap="round">
+	<g stroke="#ff3b4e" stroke-width="2" stroke-linecap="round">
 		{neon.map((n) => <path d={`M${n.x} ${n.y0} V${n.y1}`} />)}
 	</g>
 	<g fill="#ff3b4e">

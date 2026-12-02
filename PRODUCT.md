@@ -78,7 +78,8 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 - **Product proof:** RideSignup, a SaaS the founder built and operates. URL: https://ridesignup.org. Assets are still to be supplied.
 - **Founder headshot:** `src/assets/dilan-pauli.jpg`. Dilan in a slate blazer and black turtleneck, smiling, in a warmly lit office. Metadata stripped.
 - **Absent:** no testimonials, client logos, named clients, case studies, or metrics. Future work must not invent any of these.
-- **No final logo.** The footer hotlinks a `googleusercontent.com` placeholder image.
+- **Logo mark:** a skyline-over-bridge mark (`src/components/LogoMark.astro`), rebuilt as SVG from a Gemini concept the user chose on 2026-12-02. Favicons in `public/` derive from a simplified 32px version. The wordmark is set in Michroma, not drawn.
+- **Individuals illustration:** `src/assets/individuals-desk.jpg`, Gemini-generated, flat-vector style; it is an illustration, not a photo of a real workspace.
 
 ## Product Principles
 

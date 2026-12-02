@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import Icon from './Icon.astro';
+import desk from '../assets/individuals-desk.jpg';
 import CopyAddress from './CopyAddress.astro';
 import { address, mailto as mailtoFor } from '../data/contact';
 
@@ -23,6 +25,14 @@ const mailto = mailtoFor('Personal data recovery');
 				Email about data recovery <Icon name="arrow" class="size-3.5" />
 			</a>
 			<CopyAddress address={address} class="mt-4 text-mist" />
+			<Image
+				src={desk}
+				alt="Illustration of a desk lamp lighting a laptop of family photos, memory cards and two external drives, with a river and bridge at dusk through the window."
+				widths={[480, 720, 960]}
+				sizes="(min-width: 1024px) 30rem, 100vw"
+				class="mt-10 aspect-[1.6] w-full max-w-[30rem] object-cover"
+				loading="lazy"
+			/>
 		</div>
 		<ul class="border-t border-rule">
 			{tiers.map((t) => (

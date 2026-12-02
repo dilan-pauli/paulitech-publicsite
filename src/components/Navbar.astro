@@ -1,4 +1,5 @@
 ---
+import LogoMark from './LogoMark.astro';
 import Icon from './Icon.astro';
 
 const links = [
@@ -12,7 +13,7 @@ import { inquiryMailto as mailto } from '../data/contact';
 
 <header class="fixed inset-x-0 top-0 z-50 border-b border-rule bg-ink">
 	<div class="mx-auto flex h-[72px] max-w-container items-center justify-between gap-6 px-5 sm:px-8">
-		<a href="#top" class="corp inline-flex min-h-11 items-center whitespace-nowrap text-[0.85rem] text-paper no-underline sm:text-[0.9rem]" aria-label="Pauli Technology Corp., back to top">Pauli Tech</a>
+		<a href="#top" class="corp inline-flex min-h-11 items-center gap-2.5 whitespace-nowrap text-[0.85rem] text-paper no-underline sm:text-[0.9rem]" aria-label="Pauli Technology Corp., back to top"><LogoMark neon={false} class="h-8 w-auto" />Pauli Tech</a>
 
 		<nav class="hidden items-center gap-8 lg:flex" aria-label="Main">
 			{links.map((l) => <a href={l.href} class="text-[0.95rem] text-mist no-underline transition-colors hover:text-paper">{l.label}</a>)}

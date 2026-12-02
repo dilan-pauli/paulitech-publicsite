@@ -1,8 +1,7 @@
 ---
 import SkylineDusk from './SkylineDusk.astro';
 import Icon from './Icon.astro';
-import CopyAddress from './CopyAddress.astro';
-import { address, inquiryMailto } from '../data/contact';
+import { inquiryMailto } from '../data/contact';
 ---
 
 <section
@@ -26,7 +25,6 @@ import { address, inquiryMailto } from '../data/contact';
 				<a class="btn-amber" href={inquiryMailto}>
 					Email us <Icon name="arrow" />
 				</a>
-				<CopyAddress address={address} />
 			</div>
 			<p class="mt-4 text-[0.95rem] text-mist">
 				<span class="block sm:inline">Led by <a href="#about" class="link-quiet">Dilan Pauli, P.Eng.</a></span><span class="hidden sm:inline"> · </span><span class="block sm:inline">Based in Saskatoon, working across Canada</span><br class="hidden sm:inline" />
