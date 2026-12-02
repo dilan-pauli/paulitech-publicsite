@@ -1,82 +1,37 @@
 ---
+import SkylineDusk from './SkylineDusk.astro';
+import Icon from './Icon.astro';
 ---
 
-<section class="w-full max-w-container-max mx-auto px-gutter pt-20 pb-16 relative flex flex-col items-center text-center">
-	<!-- Ambient Background Glow -->
-	<div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-primary/5 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
-
-	<!-- Trust Badge -->
-	<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-surface-container-high/80 border border-outline/30 text-on-surface-variant font-label-md text-xs uppercase tracking-wider mb-8">
-		<span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
-		<span>Saskatoon, SK &bull; P.Eng. Lead &bull; Systems Advisory</span>
-	</div>
-
-	<!-- Main Headline -->
-	<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight mb-6 max-w-5xl leading-tight">
-		Systems Consulting, Advisory &amp; <br class="hidden sm:inline" />
-		<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-fixed via-primary to-secondary-fixed">
-			Managed Infrastructure
-		</span>
-	</h1>
-
-	<!-- Executive Subtitle -->
-	<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-6">
-		<strong class="text-on-surface font-semibold">Fit Over Frameworks.</strong> We sit down with founders and executive leaders to audit friction points, eliminate deliverability headaches, and tailor digital systems to how your organization actually operates—without bloated SaaS packages or cloud lock-in.
-	</p>
-
-	<p class="font-body-md text-body-md text-slate-400 max-w-2xl mb-10">
-		Acting as your objective senior technical sounding board and <span class="text-primary font-medium">Fractional CTO</span>. You bring business and corporate objectives; Pauli Tech delivers robust systems architecture, vendor vetting, and zero-headache execution.
-	</p>
-
-	<!-- CTA Buttons -->
-	<div class="flex flex-col sm:flex-row gap-4 items-center justify-center w-full max-w-md mb-14">
-		<a 
-			class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 bg-primary-container text-on-primary-container font-label-md text-sm uppercase tracking-widest font-bold rounded neon-glow-cyan hover:bg-primary-fixed hover:text-on-primary-fixed transition-all" 
-			href="mailto:info@paulitech.ca?subject=Executive%20Diagnostic%20Consultation%20-%20Pauli%20Tech"
-		>
-			<span>Schedule a Diagnostic Chat</span>
-			<span class="material-symbols-outlined text-base ml-2" aria-hidden="true">arrow_forward</span>
-		</a>
-		<a 
-			class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 bg-surface-container border border-outline/40 text-on-surface font-label-md text-sm uppercase tracking-widest font-semibold rounded hover:bg-surface-container-high hover:border-primary/50 transition-all" 
-			href="#pillars"
-		>
-			<span>Explore Core Pillars</span>
-		</a>
-	</div>
-
-	<!-- Value Proposition Badges -->
-	<div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-5xl pt-8 border-t border-outline-variant/40 text-left">
-		<div class="p-4 rounded-lg bg-surface-container/50 border border-outline-variant/30">
-			<div class="flex items-center gap-2 text-primary mb-1">
-				<span class="material-symbols-outlined text-lg">verified_user</span>
-				<span class="font-label-md text-xs uppercase tracking-wider font-bold">Client Legal Ownership</span>
+<section
+	id="top"
+	class="hero relative isolate flex min-h-[100svh] flex-col overflow-hidden pb-[78vw] pt-[72px] md:pb-[26vw]"
+>
+	<div class="relative z-10 mx-auto w-full max-w-container px-5 pt-12 sm:px-8 md:pt-14">
+		<div class="max-w-[36rem]">
+			<h1 class="corp text-[1.9rem] leading-[1.12] text-paper sm:text-[2.4rem] lg:text-[2.75rem]">
+				Pauli<br />Technology<br />Corp.
+			</h1>
+			<p class="mt-7 text-[1.6rem] font-semibold leading-[1.15] tracking-[-0.015em] text-paper sm:text-[2rem]">
+				Any technology problem, engineered to a solution you own.
+			</p>
+			<p class="mt-5 max-w-[30rem] text-lg leading-relaxed text-paper/85">
+				An engineering-led technology corporation in Saskatoon, Saskatchewan. Cloud, systems, security or a decision you’re stuck on: tell us what’s going on, we work it out with you, and every account stays in your name.
+			</p>
+			<div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+				<a class="btn-amber" href="mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technology%20Corp.">
+					Email us <Icon name="arrow" />
+				</a>
+				<p class="text-[0.95rem] text-mist">First conversation free · reply within 3 business days</p>
 			</div>
-			<p class="text-xs text-on-surface-variant">You retain 100% legal ownership of domains, primary tenants, and cloud assets.</p>
-		</div>
-
-		<div class="p-4 rounded-lg bg-surface-container/50 border border-outline-variant/30">
-			<div class="flex items-center gap-2 text-primary mb-1">
-				<span class="material-symbols-outlined text-lg">psychology</span>
-				<span class="font-label-md text-xs uppercase tracking-wider font-bold">Fractional CTO Lens</span>
-			</div>
-			<p class="text-xs text-on-surface-variant">Objective sounding board for build vs. buy, software RFP audits, and vendor pitches.</p>
-		</div>
-
-		<div class="p-4 rounded-lg bg-surface-container/50 border border-outline-variant/30">
-			<div class="flex items-center gap-2 text-primary mb-1">
-				<span class="material-symbols-outlined text-lg">security</span>
-				<span class="font-label-md text-xs uppercase tracking-wider font-bold">Hardened Deliverability</span>
-			</div>
-			<p class="text-xs text-on-surface-variant">Strict SPF, 2048-bit DKIM, and DMARC enforcement to keep proposals out of spam.</p>
-		</div>
-
-		<div class="p-4 rounded-lg bg-surface-container/50 border border-outline-variant/30">
-			<div class="flex items-center gap-2 text-primary mb-1">
-				<span class="material-symbols-outlined text-lg">receipt_long</span>
-				<span class="font-label-md text-xs uppercase tracking-wider font-bold">Pass-Through Billing</span>
-			</div>
-			<p class="text-xs text-on-surface-variant">Exact cost pass-throughs or direct vendor billing. Zero margin markup on SaaS seats.</p>
 		</div>
 	</div>
+
+	<SkylineDusk class="absolute bottom-0 left-[-112vw] aspect-[1600/560] w-[230vw] max-w-none md:left-0 md:w-full" />
 </section>
+
+<style>
+	.hero {
+		background: linear-gradient(180deg, #0c1018 0%, #141a26 38%, #222838 70%, #2c2d39 100%);
+	}
+</style>

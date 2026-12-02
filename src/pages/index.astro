@@ -2,31 +2,26 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
-import Philosophy from '../components/Philosophy.astro';
-import ServicePillars from '../components/ServicePillars.astro';
+import Capabilities from '../components/Capabilities.astro';
 import Workflow from '../components/Workflow.astro';
 import Pricing from '../components/Pricing.astro';
 import FounderCredentials from '../components/FounderCredentials.astro';
-import IndividualServices from '../components/IndividualServices.astro';
 import ContactCta from '../components/ContactCta.astro';
+import IndividualServices from '../components/IndividualServices.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<Layout 
-	title="Pauli Tech Corp. | Systems Architecture, Advisory & Managed Infrastructure"
-	description="Fit Over Frameworks. Senior systems architecture, Fractional CTO advisory, and managed infrastructure care for growing organizations in Saskatchewan and Canada."
->
+<Layout>
 	<Navbar />
 
-	<main class="flex-grow pt-[84px]">
+	<main id="main" class="flex-grow">
 		<Hero />
-		<Philosophy />
-		<ServicePillars />
+		<Capabilities />
 		<Workflow />
 		<Pricing />
 		<FounderCredentials />
-		<IndividualServices />
 		<ContactCta />
+		<IndividualServices />
 	</main>
 
 	<Footer />

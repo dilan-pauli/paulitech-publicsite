@@ -14,7 +14,7 @@ web
 
 ## Product Purpose
 
-Pauli Tech Corp. is a one-principal systems consulting practice in Saskatoon, SK. It offers three things:
+Pauli Technology Corp. is a one-principal systems consulting practice in Saskatoon, SK. It offers three things:
 
 - objective technical advisory (Fractional CTO)
 - turnkey digital identity launches (domain, DNS, email)
@@ -24,6 +24,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 
 ## Positioning
 
+- **The corporation leads, not the service list.** The site presents the company first. It is not narrowed to email, domains or DNS: Pauli Tech takes on any cloud or technology problem, and the client and the engineer work out the solution together. Specific offers are examples, not the boundary. (User direction, 2026-12-02.)
 - **A licensed Professional Engineer (P.Eng., APEGS) as the sole principal**, offering senior technical judgment to clients too small to hire it full-time.
 - **"Fit Over Frameworks."** Systems are tailored to how the client actually operates. No bloated SaaS packages, shelfware, or AI hype.
 - **Client owns everything.** Pauli Tech acts only as an authorized administrative agent. Clients keep 100% legal ownership of domains, tenants, and billing profiles, so there is no vendor lock-in.
@@ -33,6 +34,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 ## Operating Context
 
 - Every call to action is a `mailto:info@paulitech.ca` link with a subject line pre-filled for each offer. There are no booking widgets or forms.
+- **First-contact terms (confirmed):** the first conversation is free, and every inquiry gets a reply within 3 business days.
 - The engagement flow is: diagnostic conversation → fit check → transparent execution → on-call partner (retainer or ad-hoc advisory).
 - Visitors are typically weighing a vendor bid, launching a new firm, or recovering from deliverability or DNS problems.
 
@@ -54,7 +56,7 @@ The public site exists to make a non-technical visitor trust a licensed engineer
 
 ## Brand Commitments
 
-- **Legal name:** Pauli Tech Corp. ("Pauli Tech"). Based in Saskatoon, Saskatchewan, Canada.
+- **Legal name:** Pauli Technology Corp. (confirmed 2026-12-02; "Pauli Tech" is the short form). Based in Saskatoon, Saskatchewan, Canada.
 - **Founder:** Dilan Pauli, P.Eng., Founder & Principal Systems Technologist.
 - **Core idea:** "Fit Over Frameworks" and the plain-English, anti-lock-in stance are the current positioning. The wording itself is provisional (see Capabilities and Constraints).
 
@@ -65,8 +67,9 @@ The public site exists to make a non-technical visitor trust a licensed engineer
   - B.Sc. Computer Engineering, University of Saskatchewan
   - Founder bio in `src/components/FounderCredentials.astro`
 - **Product proof:** RideSignup, a SaaS the founder built and operates. Assets and URL are still to be supplied.
+- **Founder headshot:** `src/assets/dilan-pauli.jpg`. Dilan in a slate blazer and black turtleneck, smiling, in a warmly lit office. Metadata stripped.
 - **Absent:** no testimonials, client logos, named clients, case studies, or metrics. Future work must not invent any of these.
-- **No final logo or headshot.** The footer hotlinks a `googleusercontent.com` placeholder image.
+- **No final logo.** The footer hotlinks a `googleusercontent.com` placeholder image.
 
 ## Product Principles
 

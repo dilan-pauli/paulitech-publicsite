@@ -1,0 +1,81 @@
+---
+const areas = [
+	{
+		name: 'Cloud and infrastructure',
+		line: 'Moving to the cloud, tidying up what is already there, or keeping it running.',
+		examples: 'Microsoft 365 and Google Workspace, AWS, Canadian-hosted cloud, backups, domains and DNS.',
+	},
+	{
+		name: 'Systems that work together',
+		line: 'Tools that should talk to each other but don’t, and manual work that should be automated.',
+		examples: 'Integrations, data clean-up, practical automation and AI where it genuinely saves hours.',
+	},
+	{
+		name: 'Second opinions',
+		line: 'An independent engineer’s view before you spend money on software, contractors or an agency.',
+		examples: 'Build or buy, vendor quotes and RFPs, joining vendor calls to ask the hard questions.',
+	},
+	{
+		name: 'Security and ownership',
+		line: 'Making sure the accounts that run your business are secure and registered to you.',
+		examples: 'Access and passwords, multi-factor sign-in, email that reaches inboxes, recovering control from a past vendor.',
+	},
+	{
+		name: 'Larger projects',
+		line: 'Work that needs senior engineering depth, scoped with you before it starts.',
+		examples: 'Cloud architecture, Canadian data residency, technical due diligence, industrial sensors and telemetry.',
+	},
+];
+
+const principles = [
+	{
+		title: 'You own everything',
+		body: 'Domains, cloud tenants and billing profiles are registered to you. We act only as your authorized administrative agent, so you are never held hostage by a vendor, us included.',
+	},
+	{
+		title: 'Only what you need',
+		body: 'We fit the solution to how your business actually runs. No bundled software you won’t use, no subscriptions for their own sake.',
+	},
+	{
+		title: 'No markup',
+		body: 'Licences and fees from other providers are billed to you directly or passed through at exactly what they cost.',
+	},
+];
+---
+
+<section id="what-we-do" class="border-t border-rule bg-ink">
+	<div class="mx-auto grid max-w-container gap-12 px-5 py-24 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20 lg:py-32">
+		<div class="lg:sticky lg:top-28 lg:self-start">
+			<h2 class="corp text-[1.5rem] text-paper sm:text-[1.9rem]">What we do</h2>
+			<p class="mt-6 max-w-[28rem] text-lg leading-relaxed text-paper/85">
+				If it runs on a computer or in the cloud, bring it to us. You describe the problem in your own words; we work out the right fix together and explain it in plain English.
+			</p>
+			<p class="mt-4 max-w-[28rem] text-mist">
+				The areas below are examples, not a menu you have to pick from.
+			</p>
+		</div>
+
+		<ul class="border-t border-rule">
+			{areas.map((a) => (
+				<li class="grid gap-2 border-b border-rule py-7 sm:grid-cols-[minmax(0,14rem)_minmax(0,1fr)] sm:gap-8">
+					<h3 class="text-lg font-semibold leading-snug text-paper">{a.name}</h3>
+					<div>
+						<p class="leading-relaxed text-paper/90">{a.line}</p>
+						<p class="mt-2 text-[0.95rem] leading-relaxed text-mist">{a.examples}</p>
+					</div>
+				</li>
+			))}
+		</ul>
+	</div>
+
+	<div class="border-t border-rule bg-night">
+		<dl class="mx-auto grid max-w-container gap-10 px-5 py-16 sm:px-8 md:grid-cols-3 md:gap-12 lg:py-20">
+			{principles.map((p) => (
+				<div>
+					<dt class="corp text-[0.85rem] text-paper">{p.title}</dt>
+					<dd class="mt-3 leading-relaxed text-paper/85">{p.body}</dd>
+				</div>
+			))}
+		</dl>
+	</div>
+</section>

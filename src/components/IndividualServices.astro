@@ -1,69 +1,36 @@
 ---
+import Icon from './Icon.astro';
+
+const tiers = [
+	{ name: 'New drive enclosure', detail: 'Broken port or cracked case: the drive moved into a new enclosure.', price: '$49' },
+	{ name: 'Combine and clean up', detail: 'Files from up to 5 devices, duplicates removed, on one clean backup drive.', price: '$149' },
+	{ name: 'Recover lost files', detail: 'Deleted files or a formatted drive, recovered by software. No data, no charge.', price: '$249' },
+	{ name: 'Complete archive', detail: 'Combine and clean up, plus an encrypted cloud copy and a secure wipe of old computers before recycling.', price: '$349' },
+];
+const mailto = `mailto:info@paulitech.ca?subject=${encodeURIComponent('Personal data recovery - Pauli Technology Corp.')}`;
 ---
 
-<section class="w-full max-w-container-max mx-auto px-gutter py-16 border-t border-outline-variant/30" id="individual-services">
-	<div class="max-w-4xl mx-auto">
-		<div class="p-8 rounded-2xl bg-surface-container/30 border border-outline-variant/40">
-			<!-- Header -->
-			<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-6 border-b border-outline-variant/30">
-				<div>
-					<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-high text-xs font-label-md text-secondary-fixed uppercase tracking-wider mb-2">
-						<span class="material-symbols-outlined text-sm">home_storage</span>
-						<span>Auxiliary &bull; Individual Service</span>
-					</span>
-					<h3 class="font-headline-md text-xl md:text-2xl font-bold text-on-surface">
-						Personal Data Consolidation &amp; Drive Recovery
-					</h3>
-				</div>
-				<span class="text-xs font-label-md text-on-surface-variant uppercase tracking-wider md:text-right">
-					Available for Saskatoon Individuals &amp; Families
-				</span>
-			</div>
-
-			<p class="font-body-md text-sm text-slate-300 mb-8 leading-relaxed">
-				Alongside our corporate systems advisory practice, we maintain specialized bench tooling to help local individuals salvage, deduplicate, and preserve digital archives across aging hard drives, laptops, and memory cards.
+<section id="individuals" class="border-t border-rule bg-night">
+	<div class="mx-auto grid max-w-container gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
+		<div>
+			<h2 class="text-xl font-semibold text-paper">Help for individuals in Saskatoon</h2>
+			<p class="mt-4 max-w-[26rem] leading-relaxed text-mist">
+				Old hard drives, lost files, family photos spread across laptops and memory cards. Hands-on work, done locally.
 			</p>
-
-			<!-- 4 Sub-services grid -->
-			<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-				<div class="p-4 rounded-lg bg-surface-container-high/40 border border-outline-variant/30">
-					<div class="font-display-lg text-lg font-bold text-on-surface mb-1">$49</div>
-					<h4 class="font-label-md text-xs uppercase tracking-wider text-primary font-bold mb-1.5">Enclosure Rescue</h4>
-					<p class="text-xs text-on-surface-variant">Broken port or damaged casing? Drive shucked and placed in a fresh modern enclosure.</p>
-				</div>
-
-				<div class="p-4 rounded-lg bg-surface-container-high/40 border border-outline-variant/30">
-					<div class="font-display-lg text-lg font-bold text-on-surface mb-1">$149</div>
-					<h4 class="font-label-md text-xs uppercase tracking-wider text-primary font-bold mb-1.5">Data Consolidation</h4>
-					<p class="text-xs text-on-surface-variant">Data extracted from up to 5 devices, deduplicated, and unified onto one clean backup drive.</p>
-				</div>
-
-				<div class="p-4 rounded-lg bg-surface-container-high/40 border border-outline-variant/30">
-					<div class="font-display-lg text-lg font-bold text-on-surface mb-1">$249</div>
-					<h4 class="font-label-md text-xs uppercase tracking-wider text-primary font-bold mb-1.5">Logical Recovery</h4>
-					<p class="text-xs text-on-surface-variant">Formatted drives or corrupted partitions. Software-level recovery with No Data, No Charge guarantee.</p>
-				</div>
-
-				<div class="p-4 rounded-lg bg-surface-container-high/40 border border-outline-variant/30">
-					<div class="font-display-lg text-lg font-bold text-on-surface mb-1">$349</div>
-					<h4 class="font-label-md text-xs uppercase tracking-wider text-primary font-bold mb-1.5">Complete Archival</h4>
-					<p class="text-xs text-on-surface-variant">Consolidation + encrypted cloud mirror setup + certified DoD wipe for safe computer recycling.</p>
-				</div>
-			</div>
-
-			<!-- Footer Action -->
-			<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-outline-variant/30">
-				<p class="text-xs text-on-surface-variant">
-					Need help recovering an old family drive or personal laptop?
-				</p>
-				<a 
-					class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface-container-high border border-outline/50 text-xs font-label-md uppercase tracking-wider text-on-surface hover:text-primary hover:border-primary/50 transition-colors"
-					href="mailto:info@paulitech.ca?subject=Individual%20Data%20Recovery%20Inquiry%20-%20Pauli%20Tech"
-				>
-					<span>Inquire for Personal Drive Recovery</span>
-					<span class="material-symbols-outlined text-sm">arrow_forward</span>
-				</a>
-			</div>
+			<a href={mailto} class="link-quiet mt-6 inline-flex items-center gap-2">
+				Ask about data recovery <Icon name="arrow" class="size-3.5" />
+			</a>
 		</div>
+		<ul class="border-t border-rule">
+			{tiers.map((t) => (
+				<li class="flex items-baseline justify-between gap-6 border-b border-rule py-4">
+					<div>
+						<h3 class="font-semibold text-paper">{t.name}</h3>
+						<p class="mt-1 text-[0.95rem] leading-relaxed text-mist">{t.detail}</p>
+					</div>
+					<p class="shrink-0 text-lg font-semibold tabular-nums text-paper">{t.price}</p>
+				</li>
+			))}
+		</ul>
 	</div>
 </section>

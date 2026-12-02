@@ -1,266 +1,226 @@
 ---
-name: Pauli Tech Corp.
-description: Systems consulting, Fractional CTO advisory, and managed infrastructure care from Saskatoon, SK.
+name: Pauli Technology Corp.
+description: An engineering-led technology corporation whose headquarters is Saskatoon's own riverfront skyline at dusk.
 colors:
-  primary: "#38bdf8"
-  primary-container: "#0284c7"
-  on-primary-container: "#f0f9ff"
-  primary-fixed: "#00f3ff"
-  on-primary-fixed: "#001f24"
-  secondary-fixed: "#c7d2fe"
-  secondary: "#818cf8"
-  tertiary: "#2dd4bf"
-  background: "#080c14"
-  surface: "#0c111d"
-  surface-container-lowest: "#05080e"
-  surface-container: "#131a29"
-  surface-container-high: "#1a2336"
-  on-surface: "#f1f5f9"
-  on-surface-variant: "#94a3b8"
-  outline: "#334155"
-  outline-variant: "#1e293b"
+  ink: "#0a0d13"
+  night: "#0f131c"
+  dusk: "#161c29"
+  slate: "#262d3d"
+  rule: "#2f3748"
+  paper: "#ede7dc"
+  mist: "#aaa69d"
+  amber: "#ffb45c"
+  amber-lit: "#ffc983"
+  neon: "#ff3b4e"
 typography:
   display:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(2.5rem, 5vw + 1rem, 4rem)"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "-0.025em"
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "2.75rem"
+    fontWeight: 400
+    lineHeight: 1.12
+    letterSpacing: "0.04em"
   headline:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(2rem, 3.5vw + 0.5rem, 2.5rem)"
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "1.9rem"
+    fontWeight: 400
+    lineHeight: 1.25
+    letterSpacing: "0.04em"
+  statement:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "2rem"
     fontWeight: 600
-    lineHeight: 1.2
+    lineHeight: 1.15
     letterSpacing: "-0.015em"
   title:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 700
-    lineHeight: 1.3
-  body-lg:
-    fontFamily: "Inter, sans-serif"
-    fontSize: "18px"
-    fontWeight: 400
-    lineHeight: 1.6
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 600
+    lineHeight: 1.375
   body:
-    fontFamily: "Inter, sans-serif"
-    fontSize: "15px"
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "12px"
-    fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "0.1em"
+    fontFamily: "Michroma, Hanken Grotesk, sans-serif"
+    fontSize: "0.85rem"
+    fontWeight: 400
+    lineHeight: 1.25
+    letterSpacing: "0.04em"
+  meta:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.95rem"
+    fontWeight: 400
+    lineHeight: 1.625
 rounded:
-  sm: "4px"
-  md: "8px"
-  lg: "12px"
-  xl: "16px"
-  full: "9999px"
+  hairline: "2px"
 spacing:
-  unit: "8px"
-  gutter: "24px"
-  margin: "40px"
-  section-y: "80px"
-  container-max: "1280px"
+  gutter-mobile: "20px"
+  gutter: "32px"
+  container: "1240px"
+  section: "96px"
+  section-lg: "128px"
+  row: "28px"
 components:
   button-primary:
-    backgroundColor: "{colors.primary-container}"
-    textColor: "{colors.on-primary-container}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: "16px 32px"
+    backgroundColor: "{colors.amber}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.hairline}"
+    padding: "15.2px 24px"
   button-primary-hover:
-    backgroundColor: "{colors.primary-fixed}"
-    textColor: "{colors.on-primary-fixed}"
-  button-secondary:
-    backgroundColor: "{colors.surface-container}"
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: "16px 24px"
-  button-secondary-hover:
-    backgroundColor: "{colors.surface-container-high}"
-  button-card:
-    backgroundColor: "{colors.surface-container}"
-    textColor: "{colors.primary-fixed}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: "12px"
-  button-card-hover:
-    backgroundColor: "{colors.primary-container}"
-    textColor: "{colors.on-primary-container}"
-  chip-tag:
-    backgroundColor: "{colors.surface-container-high}"
-    textColor: "{colors.primary}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: "4px 10px"
-  chip-badge-pill:
-    backgroundColor: "{colors.surface-container-high}"
-    textColor: "{colors.on-surface-variant}"
-    typography: "{typography.label}"
-    rounded: "{rounded.full}"
-    padding: "6px 16px"
-  card-glass:
-    backgroundColor: "rgba(15, 23, 42, 0.7)"
-    rounded: "{rounded.lg}"
-    padding: "32px"
-  card-step:
-    backgroundColor: "{colors.surface-container}"
-    rounded: "{rounded.lg}"
-    padding: "24px"
+    backgroundColor: "{colors.amber-lit}"
+    textColor: "{colors.ink}"
+  button-primary-compact:
+    backgroundColor: "{colors.amber}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.hairline}"
+    padding: "10px 16px"
+  button-utility:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+    padding: "8px 12px"
+  link-quiet:
+    textColor: "{colors.paper}"
+  link-quiet-hover:
+    textColor: "{colors.amber}"
   nav-bar:
-    backgroundColor: "{colors.surface-container-lowest}"
-    textColor: "{colors.on-surface}"
-    height: "76px"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.mist}"
+    height: "72px"
 ---
 
-<!-- PROVISIONAL: this documents the incumbent look as shipped. The user has flagged it as a snapshot; a redesign aimed at non-technical executives is on the table. Treat rules below as "how it works today", not brand law. -->
-
-# Design System: Pauli Tech Corp.
+# Design System: Pauli Technology Corp.
 
 ## Overview
 
-**Creative North Star: "The Night Operations Desk"**
+**Creative North Star: "The Headquarters at Dusk"**
 
-A calm engineer's console after hours. The room is dark, navy rather than black, with a faint blueprint grid under everything. Light appears only where something needs attention: a cyan headline phrase, a glowing primary action, a check mark beside a guarantee. The mood is precise, technical and quietly confident, closer to a monitoring dashboard than a marketing brochure.
+A local megacorp at dusk. The mood is professional cyberpunk, a retro-future corporation, translated into something real: the Saskatoon River Landing skyline and its truss bridge over the South Saskatchewan River, drawn as an authored SVG at the moment the office windows come on. The corporation leads. Its name is set in wide Michroma capitals; everything a person actually reads is set in a plain grotesk, Hanken Grotesk, so the voice is corporate and the reading is easy.
 
-Density is moderate to high. Sections are long and full of specifics: technical terms in inline code chips, feature lists with check icons, prices set in display type. The structure is regular and symmetric: a centred section header (icon + uppercase eyebrow, headline, supporting paragraph) above a 2- or 4-column grid of bordered cards. Hierarchy comes from tonal layering and cyan emphasis, not from scale contrast or imagery. There is no photography and no illustration. Material Symbols icons carry all the pictorial load.
+The site stays dark. Surfaces are flat planes of river-ink and dusk-slate, separated by hairline rules rather than boxes. Amber is light, and only light: lit windows, the horizon glow, reflections on the river, and the one primary action. Thin neon-red verticals on the glass tower are the rare second accent and live only inside the skyline. Density is calm: long ledgers of rows, generous section padding, prices and terms stated plainly.
 
-This look is a recorded snapshot, not a settled identity. It reads strongly "technical" and suits a technical audience; PRODUCT.md's primary visitor is non-technical. Future work should extend it consistently while it stands, and should not deepen its jargon-heavy, neon-console traits without a deliberate decision.
+The world carries no film branding (no names, emblems or slogans from any film) and no third-party logos. There is no glass, no blur, no glow halo and no card used as structure.
 
 **Key Characteristics:**
-- Dark navy base (`background` / `surface`) with a 40px cyan-tinted blueprint grid across the whole page.
-- Cyan is the one real accent: sky blue for emphasis and icons, electric cyan for the hottest moments.
-- Frosted glass cards with a brighter top edge and a soft radial "circuit" glow in the bottom-right corner.
-- Space Grotesk for headlines and uppercase, wide-tracked labels; Inter for running text.
-- Small radii on actions (4px), larger on containers (12px), pills for status badges.
+- Dark, flat, hairline-ruled planes stepping between ink, night and dusk.
+- Michroma capitals for the corporate voice; Hanken Grotesk for every sentence.
+- Amber as light and as the single primary action; neon red only inside the skyline.
+- Ledgers (rows between rules) instead of cards.
+- One authored motion moment: the skyline windows light once on load.
 
 ## Colors
 
-A night-mode slate-navy scale lit by one cyan accent family; everything else is incidental.
+A night-time city palette: blue-black ground, warm paper text, amber light, one rare red.
 
 ### Primary
-- **Console Sky** (`primary`): the working accent. Section eyebrows, icons, check marks, inline links, inline code text, hover text on nav links, card hover borders (at 40–50% opacity).
-- **Deep Signal Blue** (`primary-container`): fill of primary buttons and the "Most Requested" badge. Text on it is **Ice White** (`on-primary-container`).
-- **Electric Cyan** (`primary-fixed`): the hottest point on the page. The wordmark, price emphasis, primary-button hover fill (with **Abyss Teal** `on-primary-fixed` text), and the start of the hero headline gradient.
+- **Window Amber** (#ffb45c): the colour of lit windows, the horizon haze, deck lamps and river reflections in the skyline; the fill of the primary "Email us" button; text selection; the focus ring; the hover colour of quiet links. Nothing else.
+- **Lit Amber** (#ffc983): the primary button's hover state only.
 
-### Secondary / Tertiary (incidental)
-- **Periwinkle Mist** (`secondary-fixed`) and **Soft Indigo** (`secondary`): appear on a handful of tags, the hero gradient's end stop, and hover on the Data Recovery links.
-- **Status Teal** (`tertiary`): the pulsing status dot in the hero badge and a few assurance accents.
-
-These are not roles. Do not spread them to new sections; reach for Console Sky instead.
+### Secondary
+- **Tower Neon** (#ff3b4e): thin vertical light strips on the glass tower, three aircraft-warning dots, and their broken reflections in the river. Skyline only; never on interface chrome or text.
 
 ### Neutral
-- **Midnight Ink** (`background`): browser theme colour, deepest page tone.
-- **Night Console** (`surface`): body background beneath the grid.
-- **Void** (`surface-container-lowest`): navbar backing at 80% opacity with backdrop blur.
-- **Panel Slate** (`surface-container`) and **Raised Slate** (`surface-container-high`): card fills, secondary buttons, tag and code-chip backgrounds.
-- **Frost** (`on-surface`): headlines and strong text.
-- **Fog** (`on-surface-variant`): body copy, descriptions, list text. Tailwind `slate-300`/`slate-400` are also used ad hoc for mid-emphasis text.
-- **Wire** (`outline`) and **Hairline** (`outline-variant`): borders and dividers, almost always at 30–60% opacity.
+- **River Ink** (#0a0d13): page ground, nav bar, footer, and the Capabilities and Pricing bands. Also the theme colour.
+- **Night** (#0f131c): alternate band ground (principles strip, About, Help for individuals) one step above ink.
+- **Dusk Slate** (#161c29): the brightest band ground (How we work); the step-node fill.
+- **Slate** (#262d3d): scrollbar thumb.
+- **Hairline** (#2f3748): every rule, border and divider: section tops, ledger rows, nav underline, step track, utility-button stroke.
+- **Paper** (#ede7dc): headings and primary text; body copy runs at 85–90% opacity of paper.
+- **Mist** (#aaa69d): secondary text: examples, terms, captions, nav links at rest, meta lines, check icons.
 
 ### Named Rules
-**The One Signal Rule.** Cyan is the only accent with a job. If an element needs attention, it gets Console Sky; if it needs the most attention on screen, Electric Cyan.
+**The Amber Is Light Rule.** Amber appears only as light (windows, horizon, reflections, lamps) and as the single primary action, plus the focus ring and quiet-link hover that point at actions. Never as decoration, a heading colour, a border or a background band.
 
-**The Translucent Border Rule.** Borders are never solid at full strength. Outlines sit at 30–60% opacity so panels read as edges of light, not boxes.
+**The Neon Stays In The City Rule.** Tower Neon is a skyline material. It never appears on buttons, text, rules or icons outside the illustration.
+
+**The Stay Dark Rule.** Every band is one of ink, night or dusk. There is no light section.
 
 ## Typography
 
-**Display Font:** Space Grotesk (sans-serif fallback), weights 500–900
-**Body Font:** Inter (sans-serif fallback), weights 400–700
-**Icon Font:** Material Symbols Outlined
+**Display Font:** Michroma (with Hanken Grotesk, sans-serif), self-hosted woff2
+**Body Font:** Hanken Grotesk (with ui-sans-serif, system-ui, sans-serif), self-hosted variable 400–700
 
-**Character:** Space Grotesk brings a slightly mechanical, engineered geometry to headings and labels; Inter keeps dense explanatory copy neutral and readable.
+**Character:** Michroma is extremely wide retro-future capitals: the corporation's nameplate voice. Hanken Grotesk is a plain, warm grotesk that carries every sentence, figure and price.
 
 ### Hierarchy
-- **Display** (700, `clamp(2.5rem, 5vw + 1rem, 4rem)`, 1.1): the hero H1 only. The second line is a cyan-to-periwinkle gradient fill.
-- **Headline** (600, `clamp(2rem, 3.5vw + 0.5rem, 2.5rem)`, 1.2): section H2s, always centred above a supporting paragraph.
-- **Title** (700, ~1.125–1.25rem, 1.3): card and step H3s.
-- **Body Large** (400, 18px, 1.6): hero and section lead paragraphs, max ~48rem.
-- **Body** (400, 15px, 1.6; 12–14px in cards): descriptions and feature lists.
-- **Label** (600–700, 10–13px, 0.06–0.1em tracking, uppercase): eyebrows, nav links, button text, tags, "Commercial Model" captions.
-- **Numerals**: prices and step numbers (`01`–`04`) set in Space Grotesk at 1.5–1.875rem, weight 700–900.
+- **Display** (Michroma 400, 1.9rem → 2.4rem → 2.75rem, 1.12, uppercase, 0.04em): the wordmark block "Pauli / Technology / Corp." in the hero, one word per line.
+- **Headline** (Michroma 400, 1.5rem → 1.9rem, 1.25, uppercase, 0.04em): section headings (What we do, How we work, Pricing, the About heading, the contact line at up to 2.1rem).
+- **Statement** (Hanken Grotesk 600, 1.6rem → 2rem, 1.15, −0.015em): the hero promise sentence. Prices use the same face at 600, 1.65rem, tabular figures.
+- **Title** (Hanken Grotesk 600, 1.125–1.25rem, ~1.375): ledger row names, workflow step titles, definition terms.
+- **Body** (Hanken Grotesk 400, 1.0625rem, 1.6): reading text; lead paragraphs step up to 1.125–1.25rem with relaxed leading. Measures stay between ~26rem and ~38rem.
+- **Label** (Michroma 400, 0.85–1.05rem, uppercase, 0.04em): short corporate names that are themselves content: offer names in the pricing ledger, principle terms, the nav and footer wordmark.
+- **Meta** (Hanken Grotesk 400, 0.95rem, mist): terms, examples, captions, nav links, footnotes.
 
 ### Named Rules
-**The Uppercase Label Rule.** Every small piece of interface text (nav, buttons, eyebrows, tags) is uppercase Space Grotesk with wide tracking. Sentence case is reserved for reading text.
+**The Two Voices Rule.** Michroma is for the corporation's names (wordmark, section headings, offer and principle names). Anything a reader must parse as a sentence is Hanken Grotesk. Michroma tracking stays at 0.04em; it is already wide.
+
+**The Heading Stands Alone Rule.** No eyebrow or kicker label sits above a heading. A heading opens its section directly.
 
 ## Layout
 
-A centred single column capped at 1280px (`container-max`) with 24px side gutters. Sections stack vertically with 80px vertical padding, some separated by a hairline top border at 30% opacity.
+A single centred container (1240px max) with 20px side gutters on mobile and 32px from 640px. Sections are full-bleed bands, each opened by a 1px hairline at the top, with 96px vertical padding (128px at 1024px and up).
 
-Every section follows the same frame: a centred header block (max 42–48rem) then a card grid. Grids are 1 column on mobile, 2 at `md` (768px), and 4 (pricing, workflow, hero badges) or 2 (service pillars) at `lg` (1024px). Grid gaps are 24px for compact cards and 32px for large pillar cards. The fixed navbar collapses its links below `lg`, leaving only the logo and the primary CTA; there is no mobile menu.
+The recurring desktop grid is an asymmetric 5:7 split: the heading and lead paragraph on the left (often sticky at 112px from the top), the ledger or detail on the right, with an 80px column gap. Pricing rows use three columns (13rem name, flexible detail, 15rem right-aligned price). How we work is a four-step horizontal track (two columns at tablet, one on mobile). Everything collapses to a single column on mobile; the nav collapses to a Menu disclosure below 1024px.
 
-The hero is fully centred: badge, H1, two paragraphs, a CTA pair that stacks on mobile, then a row of four value badges separated by a top hairline.
+The hero fills the viewport (100svh). Copy sits upper left over the sky; the skyline SVG is anchored to the bottom edge, full width on desktop and widened to 230vw and shifted on mobile so the glass tower stays in frame. The fixed 72px nav bar sets an 88px scroll offset for anchor links.
+
+**The Ledger Rule.** Lists of things (capabilities, offers, prices, individual services) are rows between hairlines, never a grid of boxes.
 
 ## Elevation & Depth
 
-Depth is mostly tonal and luminous rather than cast-shadow. Layers step up the slate scale (`surface` → `surface-container` → `surface-container-high`), panels are translucent with backdrop blur, and the "highest" elements glow rather than lift.
-
-### Shadow Vocabulary
-- **Cyan neon glow** (`box-shadow: 0 0 20px rgba(0,243,255,0.25), 0 0 40px rgba(56,189,248,0.1)`): the hero primary CTA only.
-- **Navbar drop** (`shadow-lg` with black at 30%): separates the fixed bar from scrolling content.
-- **Featured card halo** (`shadow-xl` with `primary` at 5%): the highlighted pricing card.
-- **Ambient hero bloom**: a 700×500px `primary`/5% ellipse blurred 120px behind the hero.
+Flat. There are no shadows anywhere in the interface. Depth comes from tonal steps between bands (ink → night → dusk) and from the skyline itself, where depth is drawn: haze, layered tower silhouettes, darker foreground truss, river gradient.
 
 ### Named Rules
-**The Glow-Not-Lift Rule.** Important things emit light; they do not float. Do not add hover lift (`translateY`) or heavy drop shadows.
+**The Flat Planes Rule.** No box-shadow, no glow halo, no glass, no backdrop blur. If something needs separation, use a hairline or a tonal band step.
 
 ## Shapes
 
-Small, firm corners on actions; softer corners on containers.
-
-- Buttons and tags: 4px.
-- Icon tiles and hero value badges: 8px.
-- Cards and panels: 12px; contact CTA panels: 16px.
-- Status badges, the "Most Requested" ribbon, and the pulse dot: full pill/circle.
-- Inline code chips: 4px with Raised Slate fill.
-
-Glass panels carry a 1px Console Sky border at 14% with a brighter 30% top edge, which reads as light catching the top of a pane.
+Square. The only radius is a 2px softening on the primary button and the focus ring; ledgers, images, the nav and the utility button have square corners. The one round form is the workflow step node (a 28px circle with a 2px paper stroke) riding a 2px hairline track. Icons are 1.75px stroke, square caps, mitred joins, drawn inline and decorative (aria-hidden). The founder portrait is a square-cornered 4:5 crop.
 
 ## Components
 
 ### Buttons
-Compact, uppercase, and engineered; fills shift to Electric Cyan on hover.
-- **Shape:** 4px corners.
-- **Primary:** Deep Signal Blue fill, Ice White label text, 16px × 32px padding (10px × 20px in the navbar), trailing `arrow_forward` icon. The hero instance adds the cyan neon glow.
-- **Hover:** fill becomes Electric Cyan with Abyss Teal text; `transition-all` at default duration.
-- **Secondary:** Panel Slate fill, Wire border at 40%, Frost text; hover raises to Raised Slate and tints the border to Console Sky at 50%.
-- **Card action:** full-width, Panel Slate fill with Electric Cyan text, flipping to the primary fill on hover.
-- **Focus:** no custom focus style exists; browsers fall back to their default outline.
+Solid, plain and warm: the lit window you are invited to knock on.
+- **Shape:** barely softened corners (2px).
+- **Primary:** Window Amber fill, River Ink text, Hanken Grotesk 700, 15.2px × 24px padding, an optional trailing arrow or leading mail icon with 9.6px gap. One per view: hero, contact, nav.
+- **Hover / Focus:** fill lifts to Lit Amber over 160ms ease-out; focus is the global 2px amber outline at 3px offset.
+- **Compact:** the nav instance runs at 10px × 16px.
+- **Utility:** the "Copy address" control: transparent on ink, 1px hairline border, paper text and copy icon, square; border brightens toward paper on hover. Confirms with "Copied" and an aria-live message.
 
-### Chips & Badges
-- **Tag:** Raised Slate fill, 4px corners, uppercase label text in Console Sky (or Fog with a Hairline border for neutral tags).
-- **Status pill:** Raised Slate at 80%, Wire border at 30%, Fog text, with a pulsing Status Teal dot.
-- **Inline code chip:** Raised Slate fill, Console Sky monospace-sized text, for domains, aliases and TLDs inside copy.
+### Quiet Links
+- **Style:** paper text with a 1px underline at 35% paper, 0.2em offset, often with a small trailing arrow.
+- **Hover:** text and underline turn amber (160ms). Used for every secondary action (per-offer emails, footer links, data recovery).
 
-### Cards / Containers
-- **Glass pillar/pricing card:** translucent navy (70%) with 12px backdrop blur, 12px corners, 24–32px padding, Console Sky edge border, bottom-right circuit glow. Hover tints the border toward Console Sky (300ms colour transition). Content: icon tile + eyebrow + title, body, check-icon list, then a hairline-separated footer row ("Commercial Model" + price).
-- **Step card:** Panel Slate at 40%, Hairline border at 40%, 12px corners, 24px padding. A large faded numeral (`01`) brightens to Console Sky on hover.
-- **Value badge:** Panel Slate at 50%, Hairline border, 8px corners, 16px padding; Console Sky icon + uppercase label, then 12px Fog text.
-- **Featured card:** stronger Console Sky border, faint halo, and a centred pill ribbon on the top edge.
+### Ledger Rows
+- **Structure:** a list opened by a hairline top border; each row closes with a hairline bottom border and 28–36px vertical padding.
+- **Content:** a title (Hanken 600, or Michroma label for priced offers), paper detail, mist secondary line; prices right-aligned, Hanken 600 with tabular figures, mist terms beneath.
+- **No background, no radius, no shadow.**
 
 ### Navigation
-Fixed top bar on Void at 80% with backdrop blur and a Hairline bottom border. Left: logo image plus an Electric Cyan "Pauli Tech" wordmark over a tiny uppercase "Systems Corp." Centre: uppercase, wide-tracked 12px Space Grotesk links in slate-300 that turn Console Sky on hover (the secondary Data Recovery link is dimmer). Right: compact primary button. Below 1024px the links are hidden.
+- **Style:** fixed 72px River Ink bar with a hairline bottom border. Michroma wordmark left; Hanken 0.95rem mist links that turn paper on hover; compact amber "Email us" at the end.
+- **Mobile:** a native disclosure ("Menu" with a three-line icon) opens a full-width ink panel of hairline-divided links and a full-width amber button. Links and Escape close it.
 
-### Section Header (signature)
-Centred block: Console Sky Material icon + uppercase eyebrow, Headline-sized H2 in Frost, then a Fog lead paragraph. Every section opens this way.
+### Workflow Track
+Four numbered steps along a 2px hairline track. Each step's number sits in a 28px dusk circle with a 2px paper ring, Michroma 0.75rem numerals, straddling the track; title and body sit below.
+
+### Skyline at Dusk (signature)
+The authored, seeded SVG of the Saskatoon riverfront: haze gradient to an amber horizon, stepped tower silhouettes with window grids in four warm tones, neon verticals on the glass tower, a four-span camelback truss bridge in near-black across the foreground, amber deck lamps and broken ripple reflections in the river. It is the only illustration and the only place the city's light lives. Its one motion: lit panes rise from 30% to 95% opacity once on load, 1100ms with cubic-bezier(0.16, 1, 0.3, 1), staggered 0–1400ms; under reduced motion they render lit instantly.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** open new sections with the signature header (icon + uppercase eyebrow, H2, lead paragraph) while this system stands.
-- **Do** use Console Sky for emphasis and icons, and save Electric Cyan for the single most important element in view.
-- **Do** keep borders translucent (30–60% opacity) and cards on the slate container scale.
-- **Do** use Material Symbols Outlined for icons, at the label size beside text.
-- **Do** add a visible `:focus-visible` treatment to any new interactive element; the incumbent system lacks one.
+- **Do** keep every band on ink, night or dusk, separated by 1px Hairline (#2f3748) tops.
+- **Do** set the corporation's names and section headings in Michroma capitals at 0.04em tracking, and every sentence in Hanken Grotesk.
+- **Do** present lists as ledgers: rows between hairlines, prices right-aligned with tabular figures.
+- **Do** reserve Window Amber for light in the skyline and for the single primary action, its focus ring and quiet-link hover.
+- **Do** limit motion to colour and underline transitions (160ms ease-out) outside the skyline's one load moment, and make that moment instant under reduced motion.
+- **Do** draw icons inline at 1.75px stroke with square caps, aria-hidden.
 
 ### Don't:
-- **Don't** introduce new uses of indigo or teal; they are incidental, not roles.
-- **Don't** add photography, illustration or new decorative effects to this look without a redesign decision; it is a provisional snapshot.
-- **Don't** use solid, full-strength borders or heavy drop shadows; depth is tonal and luminous.
-- **Don't** add hover lift (`translateY`) to cards or buttons.
-- **Don't** set reading text in uppercase or in Space Grotesk; that is for labels and headings only.
+- **Don't** use glass panels, backdrop blur, glow halos or box-shadows.
+- **Don't** use cards as structure; no boxed grids of features or prices.
+- **Don't** place eyebrow or kicker labels above headings.
+- **Don't** use amber or neon as decoration, heading colour, borders or background bands; neon never leaves the skyline.
+- **Don't** add a light-mode section or a light band.
+- **Don't** use film branding (names, emblems, slogans) or third-party logos.
+- **Don't** add a second authored motion moment, scroll-triggered reveals or looping animation.
