@@ -12,7 +12,7 @@ const mailto = 'mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technolog
 
 <header class="fixed inset-x-0 top-0 z-50 border-b border-rule bg-ink">
 	<div class="mx-auto flex h-[72px] max-w-container items-center justify-between gap-6 px-5 sm:px-8">
-		<a href="#top" class="corp py-3 text-[0.85rem] text-paper no-underline sm:text-[0.9rem]" aria-label="Pauli Technology Corp., back to top">Pauli Tech</a>
+		<a href="#top" class="corp whitespace-nowrap py-3 text-[0.85rem] text-paper no-underline sm:text-[0.9rem]" aria-label="Pauli Technology Corp., back to top">Pauli Tech</a>
 
 		<nav class="hidden items-center gap-8 lg:flex" aria-label="Main">
 			{links.map((l) => <a href={l.href} class="text-[0.95rem] text-mist no-underline transition-colors hover:text-paper">{l.label}</a>)}
@@ -26,7 +26,7 @@ const mailto = 'mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technolog
 		<details class="nav-menu">
 			<summary class="flex cursor-pointer list-none items-center gap-2 px-1 py-2 text-[0.95rem] text-paper">
 				<Icon name="menu" class="size-5" />
-				Menu
+				<span class="max-[359px]:sr-only">Menu</span>
 			</summary>
 			<div class="absolute inset-x-0 top-[72px] border-b border-rule bg-ink px-5 pb-6 pt-2 sm:px-8">
 				<ul class="divide-y divide-rule/70">

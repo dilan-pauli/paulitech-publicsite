@@ -9,11 +9,13 @@ interface Props {
 const { address, class: className } = Astro.props;
 ---
 
-<div class:list={['flex items-center gap-3', className]}>
-	<span class="text-paper">{address}</span>
+<div class:list={['flex flex-wrap items-center gap-x-3 gap-y-2', className]}>
+	<span class="copy-target select-all text-paper">{address}</span>
+	<!-- Hidden until the script runs, so a no-JS visitor never sees a dead control. -->
 	<button
 		type="button"
-		class="copy-address inline-flex items-center gap-2 border border-paper/40 px-3 py-2 text-[0.95rem] text-paper transition-colors hover:border-paper/70"
+		hidden
+		class="copy-address inline-flex min-w-[9.5rem] items-center justify-center gap-2 border border-paper/40 px-3 py-2 text-[0.95rem] text-paper transition-colors hover:border-paper/70"
 		data-address={address}
 	>
 		<Icon name="copy" class="size-4" />
@@ -23,20 +25,36 @@ const { address, class: className } = Astro.props;
 </div>
 
 <script>
+	const shortcut = /Mac|iPhone|iPad/.test(navigator.userAgent) ? '⌘C' : 'Ctrl+C';
+
 	document.querySelectorAll<HTMLButtonElement>('.copy-address').forEach((btn) => {
 		const label = btn.querySelector('.copy-label');
+		const target = btn.parentElement?.querySelector('.copy-target');
 		const status = btn.parentElement?.querySelector('[data-copy-status]');
+		let reset: number | undefined;
+
+		const announce = (text: string) => {
+			if (!status) return;
+			// Clearing first makes a repeated identical message announce again.
+			status.textContent = '';
+			requestAnimationFrame(() => (status.textContent = text));
+		};
+
+		btn.hidden = false;
 		btn.addEventListener('click', async () => {
 			const address = btn.dataset.address ?? '';
+			window.clearTimeout(reset);
 			try {
+				// navigator.clipboard is undefined outside secure contexts; that throws here and takes the fallback.
 				await navigator.clipboard.writeText(address);
 				if (label) label.textContent = 'Copied';
-				if (status) status.textContent = `${address} copied to clipboard`;
+				announce(`${address} copied to clipboard`);
 			} catch {
-				if (label) label.textContent = 'Select and copy the address';
-				if (status) status.textContent = 'Copy failed. Select the address and copy it manually.';
+				if (target) window.getSelection()?.selectAllChildren(target);
+				if (label) label.textContent = `Press ${shortcut}`;
+				announce(`Couldn't copy automatically. The address is selected; press ${shortcut} to copy it.`);
 			}
-			setTimeout(() => {
+			reset = window.setTimeout(() => {
 				if (label) label.textContent = 'Copy address';
 			}, 2500);
 		});
