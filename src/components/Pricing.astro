@@ -1,5 +1,7 @@
 ---
 import Icon from './Icon.astro';
+import CopyAddress from './CopyAddress.astro';
+import { address, mailto } from '../data/contact';
 
 interface Offer {
 	name: string;
@@ -29,14 +31,14 @@ const offers: Offer[] = [
 	},
 	{
 		name: 'Quote Review',
-		summary: 'An independent check before you sign a software, IT or agency contract.',
+		summary: 'An independent check before you sign a software, IT or agency contract. Your quote is kept confidential.',
 		includes: [
 			'Hidden recurring costs and lock-in',
 			'Design and security risks',
 			'A 1–2 page plain-English summary',
 		],
 		price: '$350–$500',
-		terms: 'flat, per review; attach the quote to your email',
+		terms: 'flat, per review; returned within 5 business days. Attach the quote to your email.',
 		subject: 'Quote Review',
 		action: 'Email about Quote Review',
 		id: 'offer-quote-review',
@@ -44,9 +46,9 @@ const offers: Offer[] = [
 	{
 		name: 'Projects',
 		summary: 'Larger work, scoped with you before anything starts.',
-		includes: ['Cloud architecture', 'Security and access', 'Technical due diligence', 'Industrial and sensor systems'],
-		price: 'Quoted',
-		terms: 'per project, in milestones',
+		includes: ['Cloud architecture', 'Security and access', 'Technology checks before you buy or invest', 'Industrial and sensor systems'],
+		price: 'From $600',
+		terms: 'quoted per project, in milestones',
 		subject: 'Project',
 		action: 'Email about Projects',
 		id: 'offer-projects',
@@ -68,8 +70,6 @@ const offers: Offer[] = [
 	},
 ];
 
-const mailto = (subject: string) =>
-	`mailto:info@paulitech.ca?subject=${encodeURIComponent(`${subject} - Pauli Technology Corp.`)}`;
 ---
 
 <section id="pricing" class="border-t border-rule bg-ink">
@@ -108,8 +108,12 @@ const mailto = (subject: string) =>
 		</ul>
 
 		<p class="mt-10 max-w-[48rem] leading-relaxed text-mist">
-			<strong class="font-semibold text-paper">No markup on third-party costs.</strong>
-			Domain fees and software licences such as Google Workspace or Microsoft 365 are billed to you directly or passed through at exactly what they cost.
+			<strong class="font-semibold text-paper">Third-party costs.</strong>
+			Google or Microsoft bills you directly for licences, and domain fees are charged at cost.
 		</p>
+		<div class="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-mist">
+			<span>Every enquiry goes to</span>
+			<CopyAddress address={address} />
+		</div>
 	</div>
 </section>

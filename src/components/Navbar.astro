@@ -7,7 +7,7 @@ const links = [
 	{ href: '#pricing', label: 'Pricing' },
 	{ href: '#about', label: 'About' },
 ];
-const mailto = 'mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technology%20Corp.';
+import { inquiryMailto as mailto } from '../data/contact';
 ---
 
 <header class="fixed inset-x-0 top-0 z-50 border-b border-rule bg-ink">
@@ -54,6 +54,9 @@ const mailto = 'mailto:info@paulitech.ca?subject=Inquiry%20-%20Pauli%20Technolog
 <script>
 	const menu = document.querySelector<HTMLDetailsElement>('.nav-menu');
 	menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => menu.removeAttribute('open')));
+	document.addEventListener('click', (e) => {
+		if (menu?.open && !menu.contains(e.target as Node)) menu.removeAttribute('open');
+	});
 	document.addEventListener('keydown', (e) => {
 		if (e.key === 'Escape' && menu?.open) {
 			menu.removeAttribute('open');

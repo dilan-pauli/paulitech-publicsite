@@ -57,6 +57,10 @@ The public site exists to make a non-technical visitor trust a licensed engineer
   - Most projects take 3 to 6 weeks.
   - No urgent or after-hours contact path is offered.
   - RideSignup's public URL is https://ridesignup.org.
+  - Quote Review is returned within 5 business days, and the attached quote is kept confidential.
+  - Projects start from about $600.
+  - APEGS registration is verifiable on the public register: https://register.apegs.ca/
+  - RideSignup is check-in and ride scheduling software for cycling clubs.
   - The 3D printing offer is not live yet.
 
 ## Brand Commitments

@@ -1,5 +1,14 @@
 ---
+import { address } from '../data/contact';
+
 const year = new Date().getFullYear();
+const links = [
+	{ href: '#what-we-do', label: 'What we do' },
+	{ href: '#how-we-work', label: 'How we work' },
+	{ href: '#pricing', label: 'Pricing' },
+	{ href: '#about', label: 'About' },
+	{ href: '#individuals', label: 'Help for individuals' },
+];
 ---
 
 <footer class="border-t border-rule bg-ink">
@@ -10,10 +19,9 @@ const year = new Date().getFullYear();
 				Engineering-led IT and cloud for businesses across Canada, based in Saskatoon, Saskatchewan. We act only as your authorized administrative agent.
 			</p>
 		</div>
-		<nav aria-label="Footer" class="flex flex-col gap-2 text-[0.95rem] md:items-end">
-			<a href="mailto:info@paulitech.ca" class="link-quiet">info@paulitech.ca</a>
-			<a href="#pricing" class="link-quiet">Pricing</a>
-			<a href="#individuals" class="link-quiet">Help for individuals</a>
+		<nav aria-label="Footer" class="flex flex-col text-[0.95rem] md:items-end md:gap-2">
+			<a href={`mailto:${address}`} class="link-quiet inline-flex min-h-11 items-center md:min-h-0">{address}</a>
+			{links.map((l) => <a href={l.href} class="link-quiet inline-flex min-h-11 items-center md:min-h-0">{l.label}</a>)}
 		</nav>
 	</div>
 	<div class="border-t border-rule">

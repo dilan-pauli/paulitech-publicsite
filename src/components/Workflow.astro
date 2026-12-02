@@ -1,4 +1,7 @@
 ---
+import Icon from './Icon.astro';
+import { inquiryMailto } from '../data/contact';
+
 const steps = [
 	{
 		title: 'A conversation',
@@ -10,7 +13,7 @@ const steps = [
 	},
 	{
 		title: 'The work, done in your name',
-		body: 'We set it up, test it on your devices, and hand over accounts that are registered to you. Most projects take 3 to 6 weeks.',
+		body: 'We set it up, test it on your devices, and hand over accounts that are registered to you. Larger projects usually take 3 to 6 weeks.',
 	},
 	{
 		title: 'On call afterwards',
@@ -32,6 +35,9 @@ const steps = [
 				</li>
 			))}
 		</ol>
+		<a href={inquiryMailto} class="link-quiet mt-12 inline-flex items-center gap-2">
+			Start with step 1: email us <Icon name="arrow" class="size-3.5" />
+		</a>
 	</div>
 </section>
 

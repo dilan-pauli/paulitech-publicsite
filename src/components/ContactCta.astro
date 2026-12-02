@@ -3,11 +3,7 @@ import Icon from './Icon.astro';
 import CopyAddress from './CopyAddress.astro';
 import SkylineDusk from './SkylineDusk.astro';
 
-const address = 'info@paulitech.ca';
-const body = encodeURIComponent(
-	'Hi Pauli Technology Corp.,\n\nWhat I’m trying to sort out:\n\nAnything you should know (deadlines, current vendors, tools we use):\n\n',
-);
-const mailto = `mailto:${address}?subject=${encodeURIComponent('Inquiry - Pauli Technology Corp.')}&body=${body}`;
+import { address, inquiryMailto as mailto } from '../data/contact';
 ---
 
 <section id="contact" class="contact relative isolate overflow-hidden border-t border-rule">
