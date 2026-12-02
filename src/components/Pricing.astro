@@ -1,0 +1,95 @@
+---
+import Icon from './Icon.astro';
+import CopyAddress from './CopyAddress.astro';
+import { address, mailto } from '../data/contact';
+
+interface Offer {
+	name: string;
+	summary: string;
+	includes: string[];
+	price: string;
+	terms: string;
+	subject: string;
+	action: string;
+	id: string;
+}
+
+const offers: Offer[] = [
+	{
+		name: 'Advisory',
+		summary: 'An engineer to think a decision through with you, or to sort out a smaller job.',
+		includes: [
+			'Build or buy, and which software',
+			'Joining calls with vendors and agencies',
+			'Scoping automation and AI that pays off',
+			'Reviewing quotes and contracts before you sign',
+		],
+		price: '$125/hour',
+		terms: 'billed in 30-minute increments',
+		subject: 'Advisory',
+		action: 'Email about Advisory',
+		id: 'offer-advisory',
+	},
+	{
+		name: 'Projects',
+		summary: 'Larger work, scoped with you before anything starts.',
+		includes: ['Cloud architecture', 'Security and access', 'Technology checks before you buy or invest', 'Industrial and sensor systems'],
+		price: 'From $600',
+		terms: 'quoted per project, in milestones',
+		subject: 'Project',
+		action: 'Email about Projects',
+		id: 'offer-projects',
+	},
+];
+
+---
+
+<section id="pricing" class="border-t border-rule bg-ink">
+	<div class="mx-auto max-w-container px-5 py-24 sm:px-8 lg:py-32">
+		<div class="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
+			<h2 class="corp text-[1.5rem] text-paper sm:text-[1.9rem]">Pricing</h2>
+			<p class="max-w-[36rem] text-lg leading-relaxed text-paper/85">
+				Prices are published so you know where you stand before the first email. All prices are in Canadian dollars, plus applicable taxes. Projects are scoped with you first, and you get the exact figure before any work starts.
+			</p>
+		</div>
+
+		<ul class="mt-14 border-t border-rule">
+			{offers.map((o) => (
+				<li id={o.id} class="offer grid gap-5 border-b border-rule py-9 lg:grid-cols-[minmax(0,13rem)_minmax(0,1fr)_minmax(0,15rem)] lg:gap-12">
+					<h3 class="corp text-[1.05rem] text-paper">{o.name}</h3>
+					<div>
+						<p class="leading-relaxed text-paper">{o.summary}</p>
+						<ul class="mt-4 grid gap-x-8 gap-y-2 text-[0.95rem] text-mist sm:grid-cols-2">
+							{o.includes.map((item) => (
+								<li class="flex gap-2.5">
+									<Icon name="check" class="mt-[0.3rem] size-3.5 shrink-0 text-mist" />
+									<span>{item}</span>
+								</li>
+							))}
+						</ul>
+					</div>
+					<div class="flex flex-col gap-1 lg:items-end lg:text-right">
+						<p class="text-[1.65rem] font-semibold tabular-nums leading-tight text-paper">{o.price}</p>
+						<p class="text-[0.95rem] text-mist">{o.terms}</p>
+						<a href={mailto(o.subject)} class="link-quiet mt-3 inline-flex items-center gap-2 text-[0.95rem]">
+							{o.action} <Icon name="arrow" class="size-3.5" />
+						</a>
+					</div>
+				</li>
+			))}
+		</ul>
+
+		<p class="mt-10 max-w-[48rem] leading-relaxed text-mist">
+			<strong class="font-semibold text-paper">Third-party costs.</strong>
+			Software and cloud providers bill you directly for licences and usage, and domain fees are charged at cost.
+		</p>
+		<p class="mt-4 max-w-[48rem] leading-relaxed text-mist">
+			<strong class="font-semibold text-paper">Ongoing support.</strong>
+			Quoted to fit your business once we know what you run.
+		</p>
+		<div class="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-mist">
+			<span>Every enquiry goes to</span>
+			<CopyAddress address={address} />
+		</div>
+	</div>
+</section>

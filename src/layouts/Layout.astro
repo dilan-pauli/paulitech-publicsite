@@ -2,22 +2,45 @@
 import '../styles/global.css';
 
 interface Props {
-	title: string;
+	title?: string;
+	description?: string;
 }
 
-const { title } = Astro.props;
+const {
+	title = "Pauli Technology Corp. | Engineering-led IT and cloud, Saskatoon",
+	description = "Pauli Technology Corp. is an engineering-led technology company in Saskatoon. Bring any cloud or technology problem and we work it out with you."
+} = Astro.props;
+
+// Root-relative paths break under the GitHub Pages project base path, so prefix BASE_URL.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(`${base}/og.png`, Astro.site).href : undefined;
 ---
 
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en-CA">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>{title}</title>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700;900&display=swap" rel="stylesheet" />
-		<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+		<meta name="description" content={description} />
+		<link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+		<link rel="icon" href={`${base}/favicon.ico`} sizes="48x48" />
+		<link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
+		<meta name="theme-color" content="#0a0d13" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:type" content="website" />
+		{canonical && <link rel="canonical" href={canonical} />}
+		{canonical && <meta property="og:url" content={canonical} />}
+		{ogImage && <meta property="og:image" content={ogImage} />}
+		{ogImage && <meta property="og:image:alt" content="Pauli Technology Corp. over a Saskatoon-inspired skyline at dusk" />}
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
 	</head>
-	<body class="bg-surface text-on-surface antialiased bg-grid-ambient min-h-screen flex flex-col relative overflow-x-hidden font-body-md text-body-md">
+	<body class="min-h-screen flex flex-col">
+		<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] btn-amber">Skip to content</a>
 		<slot />
 	</body>
 </html>

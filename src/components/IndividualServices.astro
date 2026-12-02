@@ -1,0 +1,49 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import desk from '../assets/individuals-desk.jpg';
+import CopyAddress from './CopyAddress.astro';
+import { address, mailto as mailtoFor } from '../data/contact';
+
+const tiers = [
+	{ name: 'New drive enclosure', detail: 'Broken port or cracked case: the drive moved into a new enclosure.', price: '$49' },
+	{ name: 'Combine and clean up', detail: 'Files from up to 5 devices, duplicates removed, on one clean backup drive.', price: '$149' },
+	{ name: 'Recover lost files', detail: 'Deleted files or a formatted drive, recovered by software. No data, no charge.', price: '$249' },
+	{ name: 'Complete archive', detail: 'Combine and clean up, plus an encrypted cloud copy and a secure wipe of old computers before recycling.', price: '$349' },
+];
+const mailto = mailtoFor('Personal data recovery');
+---
+
+<section id="individuals" class="border-t border-rule bg-night">
+	<div class="mx-auto grid max-w-container gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
+		<div>
+			<h2 class="text-xl font-semibold text-paper">Help for individuals in Saskatoon</h2>
+			<p class="mt-4 max-w-[26rem] leading-relaxed text-mist">
+				Old hard drives, lost files, family photos spread across laptops and memory cards. Hands-on work, done locally.
+			</p>
+			<a href={mailto} class="link-quiet mt-6 inline-flex items-center gap-2">
+				Email about data recovery <Icon name="arrow" class="size-3.5" />
+			</a>
+			<CopyAddress address={address} class="mt-4 text-mist" />
+			<Image
+				src={desk}
+				alt="Illustration of a desk lamp lighting a laptop of family photos, memory cards and two external drives, with a river and bridge at dusk through the window."
+				widths={[480, 720, 960]}
+				sizes="(min-width: 1024px) 30rem, 100vw"
+				class="mt-10 aspect-[1.6] w-full max-w-[30rem] object-cover"
+				loading="lazy"
+			/>
+		</div>
+		<ul class="border-t border-rule">
+			{tiers.map((t) => (
+				<li class="flex items-baseline justify-between gap-6 border-b border-rule py-4">
+					<div>
+						<h3 class="font-semibold text-paper">{t.name}</h3>
+						<p class="mt-1 text-[0.95rem] leading-relaxed text-mist">{t.detail}</p>
+					</div>
+					<p class="shrink-0 text-lg font-semibold tabular-nums text-paper">{t.price}</p>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "title": "Design System: Pauli Technology Corp.",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "River Ink", "canonical": "#0a0d13", "tonalRamp": ["#0a0b0e", "#232529", "#3f4248", "#5e6169", "#7e828a", "#a2a5ac", "#c6c9cf", "#eceef3"] },
+      "night": { "role": "neutral", "displayName": "Night", "canonical": "#0f131c", "tonalRamp": ["#090b0f", "#22252b", "#3e424a", "#5c616c", "#7d828e", "#a0a5af", "#c5c9d2", "#ebeef5"] },
+      "dusk": { "role": "neutral", "displayName": "Dusk Slate", "canonical": "#161c29", "tonalRamp": ["#080b11", "#21252e", "#3d424e", "#5a6170", "#7b8292", "#9fa5b3", "#c4c9d5", "#eaeff8"] },
+      "slate": { "role": "neutral", "displayName": "Slate", "canonical": "#262d3d", "tonalRamp": ["#080b12", "#21252f", "#3c424f", "#5a6172", "#7a8294", "#9ea5b5", "#c3c9d6", "#eaeef9"] },
+      "rule": { "role": "neutral", "displayName": "Hairline", "canonical": "#2f3748", "tonalRamp": ["#080b12", "#20252f", "#3b4250", "#596173", "#7a8295", "#9da5b5", "#c3c9d7", "#e9eff9"] },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ede7dc", "tonalRamp": ["#0d0b08", "#272520", "#45413b", "#656158", "#878278", "#a9a49c", "#ccc9c2", "#f1eee9"] },
+      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#aaa69d", "tonalRamp": ["#0c0b08", "#272520", "#44423c", "#646159", "#86827a", "#a8a59e", "#cbc9c3", "#f0eee9"] },
+      "amber": { "role": "primary", "displayName": "Window Amber", "canonical": "#ffb45c", "tonalRamp": ["#1c0300", "#3f1900", "#653400", "#8e5000", "#b37217", "#d19858", "#efbf8c", "#ffe7bf"] },
+      "amber-lit": { "role": "primary", "displayName": "Lit Amber", "canonical": "#ffc983", "tonalRamp": ["#180600", "#381e00", "#5c3900", "#83570f", "#a67838", "#c59d69", "#e5c399", "#ffeac9"] },
+      "neon": { "role": "secondary", "displayName": "Tower Neon", "canonical": "#ff3b4e", "tonalRamp": ["#2b0000", "#580000", "#89000e", "#bc0023", "#e63345", "#ff6f71", "#ffa19f", "#ffd0cd"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero wordmark block, Michroma capitals, one word per line." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings in Michroma capitals." },
+      "statement": { "displayName": "Statement", "purpose": "The hero promise sentence; also prices (1.65rem, tabular figures)." },
+      "title": { "displayName": "Title", "purpose": "Ledger row names, workflow step titles, definition terms." },
+      "body": { "displayName": "Body", "purpose": "All reading text; paper at 85-90% opacity." },
+      "label": { "displayName": "Label", "purpose": "Short corporate names that are content: offer names, principle terms, nav and footer wordmark. Never an eyebrow above a heading." },
+      "meta": { "displayName": "Meta", "purpose": "Mist secondary text: terms, examples, captions, nav links, footnotes." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "state-change", "value": "160ms ease-out", "purpose": "Colour and underline transitions on buttons, links and the utility button. The only interface motion." },
+      { "name": "skyline-windows-on", "value": "1100ms cubic-bezier(0.16, 1, 0.3, 1), staggered 0-1400ms", "purpose": "The one authored moment: lit panes rise from 30% to 95% opacity once on load. Instant under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single amber action (Email us). One per view: hero, contact, nav.",
+      "html": "<a class=\"ds-btn-amber\" href=\"#\">Email us <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn-amber { display: inline-flex; align-items: center; gap: 0.6rem; background: #ffb45c; color: #0a0d13; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 1.0625rem; font-weight: 700; padding: 0.95rem 1.5rem; border-radius: 2px; text-decoration: none; transition: background-color 160ms ease-out; } .ds-btn-amber:hover { background: #ffc983; } .ds-btn-amber:focus-visible { outline: 2px solid #ffb45c; outline-offset: 3px; } .ds-icon { width: 16px; height: 16px; }"
+    },
+    {
+      "name": "Utility Button",
+      "kind": "button",
+      "refersTo": "button-utility",
+      "description": "Hairline-bordered secondary control (Copy address).",
+      "html": "<div class=\"ds-util-wrap\"><button type=\"button\" class=\"ds-btn-util\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M9 9h10v10H9zM5 15V5h10\"/></svg>Copy address</button></div>",
+      "css": ".ds-util-wrap { background: #0a0d13; padding: 16px; } .ds-btn-util { display: inline-flex; align-items: center; gap: 0.5rem; background: transparent; border: 1px solid #2f3748; color: #ede7dc; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 0.95rem; padding: 0.5rem 0.75rem; cursor: pointer; transition: border-color 160ms ease-out; } .ds-btn-util:hover { border-color: rgba(237,231,220,0.6); } .ds-btn-util:focus-visible { outline: 2px solid #ffb45c; outline-offset: 3px; border-radius: 2px; } .ds-icon { width: 16px; height: 16px; }"
+    },
+    {
+      "name": "Quiet Link",
+      "kind": "custom",
+      "refersTo": "link-quiet",
+      "description": "Every secondary action: paper text, faint underline, amber on hover.",
+      "html": "<div class=\"ds-ql-wrap\"><a class=\"ds-link-quiet\" href=\"#\">Book advisory time by email <svg class=\"ds-icon-sm\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></div>",
+      "css": ".ds-ql-wrap { background: #0a0d13; padding: 16px; } .ds-link-quiet { display: inline-flex; align-items: center; gap: 0.5rem; color: #ede7dc; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 0.95rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: rgba(237,231,220,0.35); transition: text-decoration-color 160ms ease-out, color 160ms ease-out; } .ds-link-quiet:hover { color: #ffb45c; text-decoration-color: #ffb45c; } .ds-link-quiet:focus-visible { outline: 2px solid #ffb45c; outline-offset: 3px; border-radius: 2px; } .ds-icon-sm { width: 14px; height: 14px; }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Fixed 72px ink bar: Michroma wordmark, mist links, compact amber action.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-mark\" href=\"#\">Pauli Tech</a><nav class=\"ds-nav-links\"><a href=\"#\">What we do</a><a href=\"#\">How we work</a><a href=\"#\">Pricing</a><a href=\"#\">About</a><a class=\"ds-nav-cta\" href=\"#\">Email us</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; padding: 0 32px; background: #0a0d13; border-bottom: 1px solid #2f3748; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-nav-mark { font-family: 'Michroma', 'Hanken Grotesk', sans-serif; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.9rem; color: #ede7dc; text-decoration: none; } .ds-nav-links { display: flex; align-items: center; gap: 32px; } .ds-nav-links a { font-size: 0.95rem; color: #aaa69d; text-decoration: none; transition: color 160ms ease-out; } .ds-nav-links a:hover { color: #ede7dc; } .ds-nav-links a.ds-nav-cta { background: #ffb45c; color: #0a0d13; font-weight: 700; padding: 0.625rem 1rem; border-radius: 2px; transition: background-color 160ms ease-out; } .ds-nav-links a.ds-nav-cta:hover { background: #ffc983; color: #0a0d13; } .ds-nav a:focus-visible { outline: 2px solid #ffb45c; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Pricing Ledger Row",
+      "kind": "custom",
+      "refersTo": "ledger-row",
+      "description": "Rows between hairlines instead of cards: Michroma offer name, detail with checks, right-aligned price.",
+      "html": "<ul class=\"ds-ledger\"><li class=\"ds-ledger-row\"><h3 class=\"ds-ledger-name\">Advisory</h3><div><p class=\"ds-ledger-summary\">An engineer to think a decision through with you.</p><ul class=\"ds-ledger-includes\"><li><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Build or buy, and which software</li></ul></div><div class=\"ds-ledger-price\"><p class=\"ds-price\">$125/hour</p><p class=\"ds-terms\">billed in 30-minute increments</p></div></li></ul>",
+      "css": ".ds-ledger { list-style: none; margin: 0; padding: 0 24px; background: #0a0d13; border-top: 1px solid #2f3748; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-ledger-row { display: grid; grid-template-columns: minmax(0,13rem) minmax(0,1fr) minmax(0,15rem); gap: 48px; padding: 36px 0; border-bottom: 1px solid #2f3748; } .ds-ledger-name { margin: 0; font-family: 'Michroma', 'Hanken Grotesk', sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.25; font-size: 1.05rem; color: #ede7dc; } .ds-ledger-summary { margin: 0; color: #ede7dc; line-height: 1.625; } .ds-ledger-includes { list-style: none; margin: 16px 0 0; padding: 0; font-size: 0.95rem; color: #aaa69d; } .ds-ledger-includes li { display: flex; gap: 10px; } .ds-ledger-includes svg { width: 14px; height: 14px; margin-top: 0.3rem; flex-shrink: 0; } .ds-ledger-price { text-align: right; } .ds-price { margin: 0; font-size: 1.65rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.25; color: #ede7dc; } .ds-terms { margin: 4px 0 0; font-size: 0.95rem; color: #aaa69d; }"
+    },
+    {
+      "name": "Workflow Step",
+      "kind": "custom",
+      "refersTo": "workflow-step",
+      "description": "Numbered step on a 2px hairline track; 28px dusk node with a paper ring.",
+      "html": "<ol class=\"ds-steps\"><li><span class=\"ds-step-node\" aria-hidden=\"true\">1</span><h3>A conversation</h3><p>Tell us what's going on, in your own words. The first conversation is free.</p></li><li><span class=\"ds-step-node\" aria-hidden=\"true\">2</span><h3>A plan you can read</h3><p>We recommend only what's needed, with the price up front.</p></li></ol>",
+      "css": ".ds-steps { list-style: none; margin: 0; padding: 32px 24px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 32px; background: #161c29; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-steps > li { position: relative; padding-top: 40px; border-top: 2px solid #2f3748; } .ds-step-node { position: absolute; top: -15px; left: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #161c29; border: 2px solid #ede7dc; color: #ede7dc; font-family: 'Michroma', 'Hanken Grotesk', sans-serif; font-size: 0.75rem; line-height: 1; } .ds-steps h3 { margin: 0; font-size: 1.25rem; font-weight: 600; color: #ede7dc; } .ds-steps p { margin: 12px 0 0; line-height: 1.625; color: rgba(237,231,220,0.85); }"
+    },
+    {
+      "name": "Section Heading Band",
+      "kind": "custom",
+      "refersTo": "section-band",
+      "description": "Band opened by a hairline: Michroma heading with no eyebrow, then a lead paragraph in Hanken Grotesk.",
+      "html": "<section class=\"ds-band\"><h2 class=\"ds-band-h\">What we do</h2><p class=\"ds-band-lead\">If it runs on a computer or in the cloud, bring it to us. You describe the problem in your own words; we work out the right fix together.</p><p class=\"ds-band-meta\">The areas below are examples, not a menu you have to pick from.</p></section>",
+      "css": ".ds-band { background: #0a0d13; border-top: 1px solid #2f3748; padding: 64px 32px; font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-band-h { margin: 0; font-family: 'Michroma', 'Hanken Grotesk', sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.25; font-size: 1.9rem; color: #ede7dc; } .ds-band-lead { margin: 24px 0 0; max-width: 28rem; font-size: 1.125rem; line-height: 1.625; color: rgba(237,231,220,0.85); } .ds-band-meta { margin: 16px 0 0; max-width: 28rem; color: #aaa69d; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Headquarters at Dusk",
+    "overview": "A local megacorp at dusk. The mood is professional cyberpunk, a retro-future corporation, translated into something real: the Saskatoon River Landing skyline and its truss bridge over the South Saskatchewan River, drawn as an authored SVG at the moment the office windows come on. The corporation leads. Its name is set in wide Michroma capitals; everything a person actually reads is set in a plain grotesk, Hanken Grotesk, so the voice is corporate and the reading is easy.\n\nThe site stays dark. Surfaces are flat planes of river-ink and dusk-slate, separated by hairline rules rather than boxes. Amber is light, and only light: lit windows, the horizon glow, reflections on the river, and the one primary action. Thin neon-red verticals on the glass tower are the rare second accent and live only inside the skyline. Density is calm: long ledgers of rows, generous section padding, prices and terms stated plainly.\n\nThe world carries no film branding (no names, emblems or slogans from any film) and no third-party logos. There is no glass, no blur, no glow halo and no card used as structure.",
+    "keyCharacteristics": [
+      "Dark, flat, hairline-ruled planes stepping between ink, night and dusk.",
+      "Michroma capitals for the corporate voice; Hanken Grotesk for every sentence.",
+      "Amber as light and as the single primary action; neon red only inside the skyline.",
+      "Ledgers (rows between rules) instead of cards.",
+      "One authored motion moment: the skyline windows light once on load."
+    ],
+    "rules": [
+      { "name": "The Amber Is Light Rule", "body": "Amber appears only as light (windows, horizon, reflections, lamps) and as the single primary action, plus the focus ring and quiet-link hover that point at actions. Never as decoration, a heading colour, a border or a background band.", "section": "colors" },
+      { "name": "The Neon Stays In The City Rule", "body": "Tower Neon is a skyline material. It never appears on buttons, text, rules or icons outside the illustration.", "section": "colors" },
+      { "name": "The Stay Dark Rule", "body": "Every band is one of ink, night or dusk. There is no light section.", "section": "colors" },
+      { "name": "The Two Voices Rule", "body": "Michroma is for the corporation's names (wordmark, section headings, offer and principle names). Anything a reader must parse as a sentence is Hanken Grotesk. Michroma tracking stays at 0.04em; it is already wide.", "section": "typography" },
+      { "name": "The Heading Stands Alone Rule", "body": "No eyebrow or kicker label sits above a heading. A heading opens its section directly.", "section": "typography" },
+      { "name": "The Ledger Rule", "body": "Lists of things (capabilities, offers, prices, individual services) are rows between hairlines, never a grid of boxes.", "section": "layout" },
+      { "name": "The Flat Planes Rule", "body": "No box-shadow, no glow halo, no glass, no backdrop blur. If something needs separation, use a hairline or a tonal band step.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep every band on ink, night or dusk, separated by 1px Hairline (#2f3748) tops.",
+      "Do set the corporation's names and section headings in Michroma capitals at 0.04em tracking, and every sentence in Hanken Grotesk.",
+      "Do present lists as ledgers: rows between hairlines, prices right-aligned with tabular figures.",
+      "Do reserve Window Amber for light in the skyline and for the single primary action, its focus ring and quiet-link hover.",
+      "Do limit motion to colour and underline transitions (160ms ease-out) outside the skyline's one load moment, and make that moment instant under reduced motion.",
+      "Do draw icons inline at 1.75px stroke with square caps, aria-hidden."
+    ],
+    "donts": [
+      "Don't use glass panels, backdrop blur, glow halos or box-shadows.",
+      "Don't use cards as structure; no boxed grids of features or prices.",
+      "Don't place eyebrow or kicker labels above headings.",
+      "Don't use amber or neon as decoration, heading colour, borders or background bands; neon never leaves the skyline.",
+      "Don't add a light-mode section or a light band.",
+      "Don't use film branding (names, emblems, slogans) or third-party logos.",
+      "Don't add a second authored motion moment, scroll-triggered reveals or looping animation."
+    ]
+  }
+}

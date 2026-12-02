@@ -1,135 +1,28 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import Capabilities from '../components/Capabilities.astro';
+import Workflow from '../components/Workflow.astro';
+import Pricing from '../components/Pricing.astro';
+import FounderCredentials from '../components/FounderCredentials.astro';
+import ContactCta from '../components/ContactCta.astro';
+import IndividualServices from '../components/IndividualServices.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="PauliTech - Data Consolidation & IT Services">
-	<!-- TopNavBar Component -->
-	<header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-cyan-500/30 shadow-[0_4px_20px_rgba(0,243,255,0.1)] transition-all duration-200 active:scale-95">
-		<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
-			<div class="flex items-center gap-4">
-				<img alt="Pauli Tech Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV5rzmamwGa4NrlwnBf_ht_Km6EAwu5TZ9sjJDlymTrHrHZH78CJtUhyixK_6_3iHIzHslohoC5yb5lwLMWCVJkUeZCQSWULP7o7UKz1Fz9DO0K_j50EH0yfxwJ03RiKbg6gQuEhf92U6NYHo_Wj4FZC75rAmJo3I6k_lhJVsxEuXqkk8Ske9m2Fq1Xkc4sq7gvKiDagwsx7eRkeladHdlOHNL5PwbKLwR6pXy7rNMpa6tBoO272WogtVuEUdHQwhqRTm2PTxyXWQ"/>
-				<span class="text-2xl font-black text-cyan-400 drop-shadow-[0_0_10px_rgba(0,243,255,0.7)] font-display-lg text-headline-md tracking-wider">PauliTech</span>
-			</div>
-			<nav class="hidden md:flex gap-8 items-center">
-				<a class="font-['Space_Grotesk'] tracking-wider uppercase text-sm font-bold text-slate-300 hover:text-cyan-300 transition-colors duration-300 hover:drop-shadow-[0_0_5px_rgba(0,243,255,0.5)]" href="#services">Services</a>
-				<a class="font-['Space_Grotesk'] tracking-wider uppercase text-sm font-bold text-slate-300 hover:text-cyan-300 transition-colors duration-300 hover:drop-shadow-[0_0_5px_rgba(0,243,255,0.5)]" href="#pricing">Pricing</a>
-				<a class="font-['Space_Grotesk'] tracking-wider uppercase text-sm font-bold text-slate-300 hover:text-cyan-300 transition-colors duration-300 hover:drop-shadow-[0_0_5px_rgba(0,243,255,0.5)]" href="#contact">Contact</a>
-			</nav>
-			<a class="hidden md:inline-flex items-center justify-center px-6 py-2 bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest neon-glow-cyan hover:bg-primary transition-colors" href="#contact">
-				Get a Free Diagnostic
-			</a>
-		</div>
-	</header>
+<Layout>
+	<Navbar />
 
-	<!-- Main Canvas -->
-	<main class="flex-grow pt-[100px] pb-margin">
-		<!-- Hero Section -->
-		<section class="w-full max-w-container-max mx-auto px-gutter py-24 relative flex flex-col items-center text-center">
-			<!-- Decorative Glow behind Hero -->
-			<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary-container/10 rounded-full blur-[100px] -z-10"></div>
-			<h1 class="font-display-lg text-display-lg text-primary-fixed drop-shadow-[0_0_20px_rgba(0,243,255,0.5)] mb-6 max-w-4xl">
-				Data Consolidation &amp; IT Services for Saskatoon
-			</h1>
-			<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
-				Recovering your digital life with transparent pricing. We salvage data from old drives, broken housings, and corrupted partitions, merging everything securely.
-			</p>
-			<a class="inline-flex items-center justify-center px-8 py-4 bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest neon-glow-cyan hover:bg-primary transition-colors text-lg" href="#contact">
-				Get a Free Diagnostic
-				<span class="material-symbols-outlined ml-2">arrow_forward</span>
-			</a>
-		</section>
-
-		<!-- Pricing Grid Section -->
-		<section class="w-full max-w-container-max mx-auto px-gutter py-16" id="pricing">
-			<h2 class="font-headline-lg text-headline-lg text-secondary-fixed text-center mb-16 drop-shadow-[0_0_15px_rgba(254,0,254,0.4)]">Transparent Recovery Plans</h2>
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
-				<!-- Card 1 -->
-				<div class="glass-panel circuit-watermark rounded-lg p-8 flex flex-col hover:-translate-y-1 transition-transform duration-300">
-					<div class="flex justify-between items-start mb-4">
-						<h3 class="font-headline-md text-headline-md text-primary-fixed">Micro-Tier</h3>
-						<span class="font-display-lg text-headline-md text-on-surface">$49</span>
-					</div>
-					<h4 class="font-label-md text-label-md text-secondary-fixed mb-4 uppercase tracking-widest">Enclosure Rescue</h4>
-					<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
-						Broken housings? We shuck the drive and provide a new cable. 5-min labor.
-					</p>
-					<div class="mt-6 pt-6 border-t border-surface-variant">
-						<button class="w-full py-3 border border-secondary-container text-secondary-fixed font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary hover:shadow-[0_0_15px_rgba(254,0,254,0.4)] transition-all">Book Now</button>
-					</div>
-				</div>
-
-				<!-- Card 2 -->
-				<div class="glass-panel circuit-watermark rounded-lg p-8 flex flex-col relative overflow-hidden hover:-translate-y-1 transition-transform duration-300">
-					<!-- Popular Badge -->
-					<div class="absolute top-4 right-4 px-3 py-1 bg-primary-fixed/10 text-primary-fixed font-label-md text-[10px] uppercase tracking-widest border border-primary-fixed/30">Most Popular</div>
-					<div class="flex justify-between items-start mb-4">
-						<h3 class="font-headline-md text-headline-md text-primary-fixed">Tier 1</h3>
-						<div class="text-right">
-							<span class="font-display-lg text-headline-md text-on-surface">$149</span>
-							<span class="block font-label-md text-[12px] text-on-surface-variant">Flat Rate</span>
-						</div>
-					</div>
-					<h4 class="font-label-md text-label-md text-secondary-fixed mb-4 uppercase tracking-widest">Basic Data Consolidation</h4>
-					<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
-						Pull data from 5 devices, deduplicate, and merge to one drive. BYOD.
-					</p>
-					<div class="mt-6 pt-6 border-t border-surface-variant">
-						<button class="w-full py-3 bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest neon-glow-cyan hover:bg-primary transition-colors">Book Now</button>
-					</div>
-				</div>
-
-				<!-- Card 3 -->
-				<div class="glass-panel circuit-watermark rounded-lg p-8 flex flex-col hover:-translate-y-1 transition-transform duration-300">
-					<div class="flex justify-between items-start mb-4">
-						<h3 class="font-headline-md text-headline-md text-primary-fixed">Tier 2</h3>
-						<div class="text-right">
-							<span class="font-display-lg text-headline-md text-on-surface">$249</span>
-							<span class="block font-label-md text-[12px] text-on-surface-variant">Flat Rate</span>
-						</div>
-					</div>
-					<h4 class="font-label-md text-label-md text-secondary-fixed mb-4 uppercase tracking-widest">Logical Data Recovery</h4>
-					<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
-						Deleted files or corrupted partitions? Software-level recovery. No Data, No Charge guarantee.
-					</p>
-					<div class="mt-6 pt-6 border-t border-surface-variant">
-						<button class="w-full py-3 border border-secondary-container text-secondary-fixed font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary hover:shadow-[0_0_15px_rgba(254,0,254,0.4)] transition-all">Book Now</button>
-					</div>
-				</div>
-
-				<!-- Card 4 -->
-				<div class="glass-panel circuit-watermark rounded-lg p-8 flex flex-col hover:-translate-y-1 transition-transform duration-300">
-					<div class="flex justify-between items-start mb-4">
-						<h3 class="font-headline-md text-headline-md text-primary-fixed">Tier 3</h3>
-						<div class="text-right">
-							<span class="font-display-lg text-headline-md text-on-surface">$349</span>
-							<span class="block font-label-md text-[12px] text-on-surface-variant">Flat Rate</span>
-						</div>
-					</div>
-					<h4 class="font-label-md text-label-md text-secondary-fixed mb-4 uppercase tracking-widest">The Complete Archival Package</h4>
-					<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
-						Tier 1 + Cloud Mirror + Secure DoD Wipe for recycling.
-					</p>
-					<div class="mt-6 pt-6 border-t border-surface-variant">
-						<button class="w-full py-3 border border-secondary-container text-secondary-fixed font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary hover:shadow-[0_0_15px_rgba(254,0,254,0.4)] transition-all">Book Now</button>
-					</div>
-				</div>
-			</div>
-		</section>
+	<main id="main" class="flex-grow">
+		<Hero />
+		<Capabilities />
+		<Workflow />
+		<Pricing />
+		<FounderCredentials />
+		<IndividualServices />
+		<ContactCta />
 	</main>
 
-	<!-- Footer Component -->
-	<footer class="w-full py-12 relative overflow-hidden border-t border-magenta-500/20 bg-slate-950 before:absolute before:inset-0 before:bg-[linear-gradient(to_right,#1a0b2e_1px,transparent_1px),linear-gradient(to_bottom,#1a0b2e_1px,transparent_1px)] before:bg-[size:40px_40px] before:opacity-10 transition-opacity duration-300 z-10 mt-auto">
-		<div class="flex flex-col md:flex-row justify-between items-center px-8 w-full max-w-7xl mx-auto gap-6 relative z-20">
-			<div class="text-lg font-bold text-cyan-400 font-display-lg tracking-wider">PauliTech</div>
-			<div class="flex gap-6">
-				<a class="font-['Space_Grotesk'] text-xs tracking-widest uppercase text-slate-500 hover:text-magenta-400 transition-colors" href="#services">Services</a>
-				<a class="font-['Space_Grotesk'] text-xs tracking-widest uppercase text-slate-500 hover:text-magenta-400 transition-colors" href="#pricing">Pricing</a>
-				<a class="font-['Space_Grotesk'] text-xs tracking-widest uppercase text-slate-500 hover:text-magenta-400 transition-colors" href="#contact">Contact</a>
-				<a class="font-['Space_Grotesk'] text-xs tracking-widest uppercase text-slate-500 hover:text-magenta-400 transition-colors" href="mailto:info@paulitech.ca">Email Us</a>
-			</div>
-			<div class="font-['Space_Grotesk'] text-xs tracking-widest uppercase text-magenta-500 opacity-70">
-				© 2024 Pauli Tech Corp. Based in Saskatoon, SK.
-			</div>
-		</div>
-	</footer>
+	<Footer />
 </Layout>

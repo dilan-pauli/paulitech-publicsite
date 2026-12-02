@@ -1,0 +1,63 @@
+---
+import Icon from './Icon.astro';
+import { inquiryMailto } from '../data/contact';
+
+const steps = [
+	{
+		title: 'A conversation',
+		body: 'Tell us what’s going on, in your own words. The first conversation is free.',
+	},
+	{
+		title: 'A plan you can read',
+		body: 'We separate what’s actually at risk from what isn’t, and recommend only what’s needed, with the price up front.',
+	},
+	{
+		title: 'The work, done in your name',
+		body: 'We set it up, test it on your devices, and hand over accounts registered to you wherever possible. Larger projects usually take 3 to 6 weeks.',
+	},
+	{
+		title: 'On call afterwards',
+		body: 'Call on us by the hour when the next decision comes up, or arrange ongoing support that fits your business.',
+	},
+];
+---
+
+<section id="how-we-work" class="border-t border-rule bg-dusk">
+	<div class="mx-auto max-w-container px-5 py-24 sm:px-8 lg:py-32">
+		<h2 class="corp max-w-[40rem] text-[1.5rem] text-paper sm:text-[1.9rem]">How we work</h2>
+
+		<ol class="steps mt-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+			{steps.map((s, i) => (
+				<li class="relative pt-10">
+					<span class="step-node corp" aria-hidden="true">{i + 1}</span>
+					<h3 class="text-xl font-semibold text-paper">{s.title}</h3>
+					<p class="mt-3 max-w-[20rem] leading-relaxed text-paper/85">{s.body}</p>
+				</li>
+			))}
+		</ol>
+		<a href={inquiryMailto} class="link-quiet mt-12 inline-flex items-center gap-2">
+			Start with step 1: email us <Icon name="arrow" class="size-3.5" />
+		</a>
+	</div>
+</section>
+
+<style>
+	.steps > li {
+		border-top: 2px solid var(--color-rule);
+	}
+	.step-node {
+		position: absolute;
+		top: -15px;
+		left: 0;
+		display: grid;
+		place-items: center;
+		width: 28px;
+		height: 28px;
+		border-radius: 50%;
+		background: var(--color-dusk);
+		border: 2px solid var(--color-paper);
+		color: var(--color-paper);
+		font-size: 0.75rem;
+		line-height: 1;
+	}
+</style>
