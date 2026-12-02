@@ -6,7 +6,7 @@ const areas = [
 		name: 'Cloud and infrastructure',
 		line: 'Moving to the cloud, tidying up what is already there, or keeping it running.',
 		examples: 'Microsoft 365 and Google Workspace, AWS, Canadian-hosted cloud, backups, domain names and their settings.',
-		offers: ['Setup', 'Projects'],
+		offers: ['Advisory', 'Projects'],
 	},
 	{
 		name: 'Systems that work together',
@@ -18,13 +18,7 @@ const areas = [
 		name: 'Second opinions',
 		line: 'An independent engineer’s view before you spend money on software, contractors or an agency.',
 		examples: 'Build or buy, vendor quotes and requests for proposals, joining vendor calls to ask the hard questions.',
-		offers: ['Quote Review', 'Advisory'],
-	},
-	{
-		name: 'Security and ownership',
-		line: 'Making sure the accounts that run your business are secure and registered to you.',
-		examples: 'Access and passwords, multi-factor sign-in, email that reaches inboxes, recovering control from a past vendor.',
-		offers: ['Setup', 'Advisory'],
+		offers: ['Advisory'],
 	},
 	{
 		name: 'Larger projects',
@@ -36,16 +30,16 @@ const areas = [
 
 const principles = [
 	{
-		title: 'You own everything',
-		body: 'Your domains, your Microsoft 365 or Google account, and the billing are all registered to you. We’re given admin access; you stay the owner, so you are never held hostage by a vendor, us included.',
+		title: 'You stay the owner',
+		body: 'Wherever we can, your domains, accounts and billing are registered to you, and we work through admin access you grant. You’re never held hostage by a vendor, us included.',
 	},
 	{
 		title: 'Only what you need',
 		body: 'We fit the solution to how your business actually runs. No bundled software you won’t use, no subscriptions for their own sake.',
 	},
 	{
-		title: 'No markup',
-		body: 'Licences and fees from other providers are billed to you directly or passed through at exactly what they cost.',
+		title: 'Clear costs',
+		body: 'Licences and fees from other providers are listed separately from our work, so you always see what you’re paying for and who it goes to.',
 	},
 ];
 const offerId = (name: string) => `#offer-${name.toLowerCase().replace(/\s+/g, '-')}`;
@@ -59,7 +53,7 @@ const offerId = (name: string) => `#offer-${name.toLowerCase().replace(/\s+/g, '
 				If it runs on a computer or in the cloud, bring it to us. You describe the problem in your own words; we work out the right fix together and explain it in plain English.
 			</p>
 			<p class="mt-4 max-w-[28rem] text-mist">
-				The areas below are examples, not a menu you have to pick from.
+				The areas below are examples. If your problem isn’t listed, ask anyway.
 			</p>
 			<a href="#individuals" class="link-quiet mt-4 inline-flex items-center gap-2 text-[0.95rem]">
 				Personal data recovery in Saskatoon <Icon name="arrow" class="size-3.5" />

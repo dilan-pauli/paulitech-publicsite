@@ -22,26 +22,13 @@ const offers: Offer[] = [
 			'Build or buy, and which software',
 			'Joining calls with vendors and agencies',
 			'Scoping automation and AI that pays off',
+			'Reviewing quotes and contracts before you sign',
 		],
 		price: '$125/hour',
 		terms: 'billed in 30-minute increments',
 		subject: 'Advisory',
 		action: 'Email about Advisory',
 		id: 'offer-advisory',
-	},
-	{
-		name: 'Quote Review',
-		summary: 'An independent check before you sign a software, IT or agency contract. Your quote is kept confidential.',
-		includes: [
-			'Hidden recurring costs and lock-in',
-			'Design and security risks',
-			'A 1–2 page plain-English summary',
-		],
-		price: '$350–$500',
-		terms: 'flat, per review; returned within 5 business days. Attach the quote to your email.',
-		subject: 'Quote Review',
-		action: 'Email about Quote Review',
-		id: 'offer-quote-review',
 	},
 	{
 		name: 'Projects',
@@ -53,21 +40,6 @@ const offers: Offer[] = [
 		action: 'Email about Projects',
 		id: 'offer-projects',
 	},
-	{
-		name: 'Setup',
-		summary: 'A new business, a rebrand, or a setup that was never done properly.',
-		includes: [
-			'Domain registered in your name and locked',
-			'Business email on Google Workspace or Microsoft 365',
-			'Email settings that keep your messages out of spam',
-			'Onboarding on your phone and computer',
-		],
-		price: '$300–$450',
-		terms: 'one time',
-		subject: 'Setup',
-		action: 'Email about Setup',
-		id: 'offer-setup',
-	},
 ];
 
 ---
@@ -77,7 +49,7 @@ const offers: Offer[] = [
 		<div class="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
 			<h2 class="corp text-[1.5rem] text-paper sm:text-[1.9rem]">Pricing</h2>
 			<p class="max-w-[36rem] text-lg leading-relaxed text-paper/85">
-				Prices are published so you know where you stand before the first email. All prices are in Canadian dollars, plus applicable taxes. Where a price is a range, complexity and time involved set where it lands, and you get the exact figure before any work starts.
+				Prices are published so you know where you stand before the first email. All prices are in Canadian dollars, plus applicable taxes. Projects are scoped with you first, and you get the exact figure before any work starts.
 			</p>
 		</div>
 
@@ -109,7 +81,7 @@ const offers: Offer[] = [
 
 		<p class="mt-10 max-w-[48rem] leading-relaxed text-mist">
 			<strong class="font-semibold text-paper">Third-party costs.</strong>
-			Google or Microsoft bills you directly for licences, and domain fees are charged at cost.
+			Software and cloud providers bill you directly for licences and usage, and domain fees are charged at cost.
 		</p>
 		<div class="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-mist">
 			<span>Every enquiry goes to</span>
