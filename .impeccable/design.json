@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T15:51:21+00:00",
+  "title": "Design System: Pauli Tech Corp.",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Console Sky",
+        "canonical": "#38bdf8",
+        "tonalRamp": [
+          "#000d17",
+          "#042939",
+          "#004968",
+          "#006b9a",
+          "#118ebf",
+          "#6bafd2",
+          "#a9d0e5",
+          "#d9f3ff"
+        ]
+      },
+      "primary-container": {
+        "role": "primary",
+        "displayName": "Deep Signal Blue",
+        "canonical": "#0284c7",
+        "tonalRamp": [
+          "#000c18",
+          "#0a283b",
+          "#07466b",
+          "#00679f",
+          "#318ac4",
+          "#73acd7",
+          "#adcee8",
+          "#dbf2ff"
+        ]
+      },
+      "on-primary-container": {
+        "role": "primary",
+        "displayName": "Ice White",
+        "canonical": "#f0f9ff",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232527",
+          "#3e4346",
+          "#5c6267",
+          "#7c8388",
+          "#a1a6a9",
+          "#c6cacc",
+          "#eceff0"
+        ]
+      },
+      "primary-fixed": {
+        "role": "primary",
+        "displayName": "Electric Cyan",
+        "canonical": "#00f3ff",
+        "tonalRamp": [
+          "#000f12",
+          "#002c30",
+          "#004f56",
+          "#007580",
+          "#0098a2",
+          "#54b6bd",
+          "#a0d4d8",
+          "#d3f7f9"
+        ]
+      },
+      "on-primary-fixed": {
+        "role": "primary",
+        "displayName": "Abyss Teal",
+        "canonical": "#001f24",
+        "tonalRamp": [
+          "#070c0d",
+          "#1d2729",
+          "#344649",
+          "#4b676c",
+          "#6c888d",
+          "#95a9ad",
+          "#bfccce",
+          "#e8f0f2"
+        ]
+      },
+      "secondary-fixed": {
+        "role": "secondary",
+        "displayName": "Periwinkle Mist",
+        "canonical": "#c7d2fe",
+        "tonalRamp": [
+          "#090b12",
+          "#212430",
+          "#3b4157",
+          "#575f80",
+          "#7880a3",
+          "#9da4be",
+          "#c4c8d8",
+          "#ebeef9"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Soft Indigo",
+        "canonical": "#818cf8",
+        "tonalRamp": [
+          "#07091b",
+          "#1e2241",
+          "#363b75",
+          "#4f56ae",
+          "#6e78d4",
+          "#959fe2",
+          "#bfc6ef",
+          "#e7edff"
+        ]
+      },
+      "tertiary": {
+        "role": "tertiary",
+        "displayName": "Status Teal",
+        "canonical": "#2dd4bf",
+        "tonalRamp": [
+          "#000f0c",
+          "#002c27",
+          "#005045",
+          "#007566",
+          "#009887",
+          "#66b6a9",
+          "#a7d4cb",
+          "#d7f6f0"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Midnight Ink",
+        "canonical": "#080c14",
+        "tonalRamp": [
+          "#05080e",
+          "#080c14",
+          "#0c111d",
+          "#0f1422",
+          "#131a29",
+          "#1a2336",
+          "#232d43",
+          "#1e293b"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Night Console",
+        "canonical": "#0c111d",
+        "tonalRamp": [
+          "#05080e",
+          "#080c14",
+          "#0c111d",
+          "#0f1422",
+          "#131a29",
+          "#1a2336",
+          "#232d43",
+          "#1e293b"
+        ]
+      },
+      "surface-container-lowest": {
+        "role": "neutral",
+        "displayName": "Void",
+        "canonical": "#05080e",
+        "tonalRamp": [
+          "#05080e",
+          "#080c14",
+          "#0c111d",
+          "#0f1422",
+          "#131a29",
+          "#1a2336",
+          "#232d43",
+          "#1e293b"
+        ]
+      },
+      "surface-container": {
+        "role": "neutral",
+        "displayName": "Panel Slate",
+        "canonical": "#131a29",
+        "tonalRamp": [
+          "#05080e",
+          "#080c14",
+          "#0c111d",
+          "#0f1422",
+          "#131a29",
+          "#1a2336",
+          "#232d43",
+          "#1e293b"
+        ]
+      },
+      "surface-container-high": {
+        "role": "neutral",
+        "displayName": "Raised Slate",
+        "canonical": "#1a2336",
+        "tonalRamp": [
+          "#05080e",
+          "#080c14",
+          "#0c111d",
+          "#0f1422",
+          "#131a29",
+          "#1a2336",
+          "#232d43",
+          "#1e293b"
+        ]
+      },
+      "on-surface": {
+        "role": "neutral",
+        "displayName": "Frost",
+        "canonical": "#f1f5f9",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404244",
+          "#5f6264",
+          "#808386",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#edeeef"
+        ]
+      },
+      "on-surface-variant": {
+        "role": "neutral",
+        "displayName": "Fog",
+        "canonical": "#94a3b8",
+        "tonalRamp": [
+          "#090b0f",
+          "#21252b",
+          "#3b434e",
+          "#566273",
+          "#778395",
+          "#9da6b3",
+          "#c4cad2",
+          "#ebeff4"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Wire",
+        "canonical": "#334155",
+        "tonalRamp": [
+          "#090b0f",
+          "#21252c",
+          "#3a434f",
+          "#556275",
+          "#768397",
+          "#9ca6b5",
+          "#c3cad3",
+          "#eaeff5"
+        ]
+      },
+      "outline-variant": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#1e293b",
+        "tonalRamp": [
+          "#090b0f",
+          "#21252c",
+          "#3b424e",
+          "#576274",
+          "#778396",
+          "#9da6b4",
+          "#c4c9d2",
+          "#ebeff5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero H1 only; second line uses a cyan-to-periwinkle gradient fill."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Centred section H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and step H3s."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Hero and section lead paragraphs."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and feature lists (12–14px inside cards)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase, wide-tracked nav, buttons, eyebrows and tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "neon-glow-cyan",
+        "value": "0 0 20px rgba(0,243,255,0.25), 0 0 40px rgba(56,189,248,0.1)",
+        "purpose": "Hero primary CTA only."
+      },
+      {
+        "name": "navbar-drop",
+        "value": "0 10px 15px -3px rgba(0,0,0,0.3), 0 4px 6px -4px rgba(0,0,0,0.3)",
+        "purpose": "Separates the fixed navbar from scrolling content."
+      },
+      {
+        "name": "featured-halo",
+        "value": "0 20px 25px -5px rgba(56,189,248,0.05), 0 8px 10px -6px rgba(56,189,248,0.05)",
+        "purpose": "Highlighted pricing card."
+      },
+      {
+        "name": "glass-panel",
+        "value": "background: rgba(15,23,42,0.7); backdrop-filter: blur(12px); border: 1px solid rgba(56,189,248,0.14); border-top: 1px solid rgba(56,189,248,0.3)",
+        "purpose": "Frosted card surface (not a shadow; carried here because the frontmatter cannot hold it)."
+      },
+      {
+        "name": "bg-grid-ambient",
+        "value": "linear-gradient(to right, rgba(56,189,248,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(56,189,248,0.04) 1px, transparent 1px); background-size: 40px 40px",
+        "purpose": "Page-wide blueprint grid on body."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-shift",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Default hover colour/border transitions."
+      },
+      {
+        "name": "card-border",
+        "value": "300ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Pillar card border tint on hover."
+      },
+      {
+        "name": "status-pulse",
+        "value": "2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "purpose": "Hero status dot opacity pulse."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action (mailto). Hero instance carries the cyan neon glow.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Schedule a Diagnostic Chat<svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"m16.2 13H4v-2h12.2l-5.6-5.6L12 4l8 8-8 8-1.4-1.4 5.6-5.6Z\"/></svg></a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;padding:16px 32px;background:var(--color-primary-container, #0284c7);color:var(--color-on-primary-container, #f0f9ff);font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:4px;box-shadow:0 0 20px rgba(0,243,255,.25),0 0 40px rgba(56,189,248,.1);transition:all .15s}.ds-btn-primary:hover{background:var(--color-primary-fixed, #00f3ff);color:var(--color-on-primary-fixed, #001f24)}.ds-btn-primary:focus-visible{outline:2px solid var(--color-primary-fixed, #00f3ff);outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet companion action, usually an in-page anchor.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Explore Core Pillars</a>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;padding:16px 24px;background:var(--color-surface-container, #131a29);color:var(--color-on-surface, #f1f5f9);border:1px solid rgba(51,65,85,.4);font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:all .15s}.ds-btn-secondary:hover{background:var(--color-surface-container-high, #1a2336);border-color:rgba(56,189,248,.5)}.ds-btn-secondary:focus-visible{outline:2px solid var(--color-primary, #38bdf8);outline-offset:3px}"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Fixed translucent top bar; uppercase links hidden below 1024px.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-nav-mark\">Pauli Tech<small>Systems Corp.</small></span><nav><a href=\"#\">Service Pillars</a><a href=\"#\">How We Work</a><a href=\"#\">Pricing</a></nav><a class=\"ds-nav-cta\" href=\"#\">Book a Diagnostic</a></header>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 24px;background:rgba(5,8,14,.8);backdrop-filter:blur(12px);border-bottom:1px solid rgba(30,41,59,.6)}.ds-nav-mark{display:flex;flex-direction:column;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--color-primary-fixed, #00f3ff);letter-spacing:-.02em}.ds-nav-mark small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--color-on-surface-variant, #94a3b8);font-weight:600}.ds-nav nav{display:flex;gap:28px}.ds-nav nav a{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#cbd5e1;text-decoration:none;transition:color .15s}.ds-nav nav a:hover{color:var(--color-primary, #38bdf8)}.ds-nav-cta{padding:10px 20px;background:var(--color-primary-container, #0284c7);color:var(--color-on-primary-container, #f0f9ff);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:4px}.ds-nav-cta:hover{background:var(--color-primary-fixed, #00f3ff);color:var(--color-on-primary-fixed, #001f24)}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "Small uppercase category tag on cards.",
+      "html": "<span class=\"ds-tag\">Turnkey Launch</span>",
+      "css": ".ds-tag{display:inline-block;padding:4px 10px;background:var(--color-surface-container-high, #1a2336);color:var(--color-primary, #38bdf8);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px}"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "chip-badge-pill",
+      "description": "Hero trust badge with a pulsing status dot.",
+      "html": "<span class=\"ds-pill\"><i></i>Saskatoon, SK &bull; P.Eng. Lead</span>",
+      "css": ".ds-pill{display:inline-flex;align-items:center;gap:10px;padding:6px 16px;background:rgba(26,35,54,.8);border:1px solid rgba(51,65,85,.3);border-radius:9999px;color:var(--color-on-surface-variant, #94a3b8);font-family:'Space Grotesk',sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase}.ds-pill i{width:8px;height:8px;border-radius:50%;background:var(--color-tertiary, #2dd4bf);animation:ds-pulse 2s cubic-bezier(.4,0,.6,1) infinite}@keyframes ds-pulse{50%{opacity:.5}}@media (prefers-reduced-motion:reduce){.ds-pill i{animation:none}}"
+    },
+    {
+      "name": "Glass Card",
+      "kind": "card",
+      "refersTo": "card-glass",
+      "description": "Signature frosted panel for pillars and pricing, with bright top edge and corner circuit glow.",
+      "html": "<article class=\"ds-glass\"><span class=\"ds-glass-eyebrow\">Pillar 01</span><h3>Digital Foundations</h3><p>Turnkey identity deployment for new corporations and practices.</p><footer><span>Commercial Model</span><b>$300 – $450 CAD</b></footer></article>",
+      "css": ".ds-glass{position:relative;max-width:420px;padding:32px;background:rgba(15,23,42,.7);backdrop-filter:blur(12px);border:1px solid rgba(56,189,248,.14);border-top-color:rgba(56,189,248,.3);border-radius:12px;transition:border-color .3s}.ds-glass:hover{border-color:rgba(56,189,248,.4)}.ds-glass::after{content:'';position:absolute;right:0;bottom:0;width:120px;height:120px;background:radial-gradient(circle at 100% 100%,rgba(56,189,248,.08),transparent 70%);border-bottom-right-radius:inherit;pointer-events:none}.ds-glass-eyebrow{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-primary, #38bdf8)}.ds-glass h3{margin:4px 0 12px;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--color-on-surface, #f1f5f9)}.ds-glass p{margin:0 0 24px;font-family:Inter,sans-serif;font-size:14px;line-height:1.6;color:#cbd5e1}.ds-glass footer{display:flex;justify-content:space-between;padding-top:24px;border-top:1px solid rgba(30,41,59,.4);font-family:'Space Grotesk',sans-serif;font-size:12px}.ds-glass footer span{text-transform:uppercase;letter-spacing:.06em;color:var(--color-on-surface-variant, #94a3b8)}.ds-glass footer b{font-size:14px;color:var(--color-primary-fixed, #00f3ff)}"
+    },
+    {
+      "name": "Step Card",
+      "kind": "card",
+      "refersTo": "card-step",
+      "description": "Numbered workflow step; numeral brightens on hover.",
+      "html": "<article class=\"ds-step\"><div class=\"ds-step-num\">01</div><h3>The Conversation</h3><p>A diagnostic conversation examining your current setup and vendor friction.</p><footer>Scope &amp; Risk Discovery</footer></article>",
+      "css": ".ds-step{max-width:280px;padding:24px;background:rgba(19,26,41,.4);border:1px solid rgba(30,41,59,.4);border-radius:12px;transition:border-color .15s}.ds-step:hover{border-color:rgba(56,189,248,.4)}.ds-step-num{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:900;color:rgba(56,189,248,.4);margin-bottom:16px;transition:color .15s}.ds-step:hover .ds-step-num{color:var(--color-primary, #38bdf8)}.ds-step h3{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;color:var(--color-on-surface, #f1f5f9)}.ds-step p{margin:0;font-family:Inter,sans-serif;font-size:14px;line-height:1.6;color:var(--color-on-surface-variant, #94a3b8)}.ds-step footer{margin-top:24px;padding-top:16px;border-top:1px solid rgba(30,41,59,.3);font-family:'Space Grotesk',sans-serif;font-size:12px;color:#94a3b8}"
+    },
+    {
+      "name": "Section Header",
+      "kind": "custom",
+      "description": "Signature opener for every section: icon eyebrow, H2, lead.",
+      "html": "<header class=\"ds-sechead\"><span class=\"ds-sechead-eyebrow\"><svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"currentColor\"/></svg>How We Work</span><h2>A Direct, Plain-English Engagement Workflow</h2><p>Zero bureaucratic friction. We diagnose real operational needs.</p></header>",
+      "css": ".ds-sechead{max-width:672px;margin:0 auto;text-align:center}.ds-sechead-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-primary, #38bdf8)}.ds-sechead h2{margin:12px 0 16px;font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,3.5vw + .5rem,2.5rem);font-weight:600;line-height:1.2;letter-spacing:-.015em;color:var(--color-on-surface, #f1f5f9)}.ds-sechead p{margin:0;font-family:Inter,sans-serif;font-size:15px;line-height:1.6;color:var(--color-on-surface-variant, #94a3b8)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night Operations Desk",
+    "overview": "A calm engineer's console after hours. The room is dark, navy rather than black, with a faint blueprint grid under everything. Light appears only where something needs attention: a cyan headline phrase, a glowing primary action, a check mark beside a guarantee. The mood is precise, technical and quietly confident, closer to a monitoring dashboard than a marketing brochure.\n\nDensity is moderate to high. Sections are long and full of specifics: technical terms in inline code chips, feature lists with check icons, prices set in display type. The structure is regular and symmetric: a centred section header (icon + uppercase eyebrow, headline, supporting paragraph) above a 2- or 4-column grid of bordered cards. Hierarchy comes from tonal layering and cyan emphasis, not from scale contrast or imagery. There is no photography and no illustration. Material Symbols icons carry all the pictorial load.\n\nThis look is a recorded snapshot, not a settled identity. It reads strongly \"technical\" and suits a technical audience; PRODUCT.md's primary visitor is non-technical. Future work should extend it consistently while it stands, and should not deepen its jargon-heavy, neon-console traits without a deliberate decision.",
+    "keyCharacteristics": [
+      "Dark navy base (`background` / `surface`) with a 40px cyan-tinted blueprint grid across the whole page.",
+      "Cyan is the one real accent: sky blue for emphasis and icons, electric cyan for the hottest moments.",
+      "Frosted glass cards with a brighter top edge and a soft radial \"circuit\" glow in the bottom-right corner.",
+      "Space Grotesk for headlines and uppercase, wide-tracked labels; Inter for running text.",
+      "Small radii on actions (4px), larger on containers (12px), pills for status badges."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "Cyan is the only accent with a job. If an element needs attention, it gets Console Sky; if it needs the most attention on screen, Electric Cyan.",
+        "section": "colors"
+      },
+      {
+        "name": "The Translucent Border Rule",
+        "body": "Borders are never solid at full strength. Outlines sit at 30–60% opacity so panels read as edges of light, not boxes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Uppercase Label Rule",
+        "body": "Every small piece of interface text (nav, buttons, eyebrows, tags) is uppercase Space Grotesk with wide tracking. Sentence case is reserved for reading text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Glow-Not-Lift Rule",
+        "body": "Important things emit light; they do not float. Do not add hover lift (`translateY`) or heavy drop shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open new sections with the signature header (icon + uppercase eyebrow, H2, lead paragraph) while this system stands.",
+      "**Do** use Console Sky for emphasis and icons, and save Electric Cyan for the single most important element in view.",
+      "**Do** keep borders translucent (30–60% opacity) and cards on the slate container scale.",
+      "**Do** use Material Symbols Outlined for icons, at the label size beside text.",
+      "**Do** add a visible `:focus-visible` treatment to any new interactive element; the incumbent system lacks one."
+    ],
+    "donts": [
+      "**Don't** introduce new uses of indigo or teal; they are incidental, not roles.",
+      "**Don't** add photography, illustration or new decorative effects to this look without a redesign decision; it is a provisional snapshot.",
+      "**Don't** use solid, full-strength borders or heavy drop shadows; depth is tonal and luminous.",
+      "**Don't** add hover lift (`translateY`) to cards or buttons.",
+      "**Don't** set reading text in uppercase or in Space Grotesk; that is for labels and headings only."
+    ]
+  }
+}

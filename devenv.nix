@@ -1,10 +1,32 @@
 { pkgs, lib, config, inputs, ... }:
 
+let
+  playwrightBrowsers = pkgs.playwright-driver.browsers.override {
+    withFirefox = false;
+    withWebkit = false;
+    withFfmpeg = false;
+    withChromiumHeadlessShell = false;
+  };
+
+  # The bundle's directory name embeds Playwright's revision (chromium-<rev>),
+  # so resolve it at runtime instead of hard-coding it.
+  playwrightChromium = pkgs.writeShellScriptBin "playwright-chromium" ''
+    exec ${playwrightBrowsers}/chromium-*/chrome-linux64/chrome "$@"
+  '';
+in
 {
   # https://devenv.sh/packages/
   packages = with pkgs; [
     git
+    playwrightChromium
   ];
+
+  env = {
+    PLAYWRIGHT_BROWSERS_PATH = "${playwrightBrowsers}";
+    PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = "1";
+    PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS = "true";
+    IMPECCABLE_BROWSER = "${playwrightChromium}/bin/playwright-chromium";
+  };
 
   # https://devenv.sh/languages/
   languages.javascript = {
