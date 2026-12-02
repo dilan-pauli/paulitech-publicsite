@@ -1,36 +1,43 @@
 ---
+import Icon from './Icon.astro';
+
 const areas = [
 	{
 		name: 'Cloud and infrastructure',
 		line: 'Moving to the cloud, tidying up what is already there, or keeping it running.',
 		examples: 'Microsoft 365 and Google Workspace, AWS, Canadian-hosted cloud, backups, domains and DNS.',
+		offers: ['Setup', 'Projects'],
 	},
 	{
 		name: 'Systems that work together',
 		line: 'Tools that should talk to each other but don’t, and manual work that should be automated.',
 		examples: 'Integrations, data clean-up, practical automation and AI where it genuinely saves hours.',
+		offers: ['Advisory', 'Projects'],
 	},
 	{
 		name: 'Second opinions',
 		line: 'An independent engineer’s view before you spend money on software, contractors or an agency.',
 		examples: 'Build or buy, vendor quotes and RFPs, joining vendor calls to ask the hard questions.',
+		offers: ['Quote Review', 'Advisory'],
 	},
 	{
 		name: 'Security and ownership',
 		line: 'Making sure the accounts that run your business are secure and registered to you.',
 		examples: 'Access and passwords, multi-factor sign-in, email that reaches inboxes, recovering control from a past vendor.',
+		offers: ['Setup', 'Advisory'],
 	},
 	{
 		name: 'Larger projects',
 		line: 'Work that needs senior engineering depth, scoped with you before it starts.',
-		examples: 'Cloud architecture, Canadian data residency, technical due diligence, industrial sensors and telemetry.',
+		examples: 'Cloud architecture, keeping data stored in Canada, technical due diligence, industrial sensor systems.',
+		offers: ['Projects'],
 	},
 ];
 
 const principles = [
 	{
 		title: 'You own everything',
-		body: 'Domains, cloud tenants and billing profiles are registered to you. We act only as your authorized administrative agent, so you are never held hostage by a vendor, us included.',
+		body: 'Your domains, your Microsoft 365 or Google account, and the billing are all registered to you. We’re given admin access; you stay the owner, so you are never held hostage by a vendor, us included.',
 	},
 	{
 		title: 'Only what you need',
@@ -41,6 +48,7 @@ const principles = [
 		body: 'Licences and fees from other providers are billed to you directly or passed through at exactly what they cost.',
 	},
 ];
+const offerId = (name: string) => `#offer-${name.toLowerCase().replace(/\s+/g, '-')}`;
 ---
 
 <section id="what-we-do" class="border-t border-rule bg-ink">
@@ -53,6 +61,9 @@ const principles = [
 			<p class="mt-4 max-w-[28rem] text-mist">
 				The areas below are examples, not a menu you have to pick from.
 			</p>
+			<a href="#individuals" class="link-quiet mt-4 inline-flex items-center gap-2 text-[0.95rem]">
+				Personal data recovery in Saskatoon <Icon name="arrow" class="size-3.5" />
+			</a>
 		</div>
 
 		<ul class="border-t border-rule">
@@ -62,6 +73,12 @@ const principles = [
 					<div>
 						<p class="leading-relaxed text-paper/90">{a.line}</p>
 						<p class="mt-2 text-[0.95rem] leading-relaxed text-mist">{a.examples}</p>
+						<p class="mt-3 text-[0.95rem] text-mist">
+							Usually through{' '}
+							{a.offers.map((name, i) => (
+								<>{i > 0 && ' or '}<a href={offerId(name)} class="link-quiet">{name}</a></>
+							))}
+						</p>
 					</div>
 				</li>
 			))}

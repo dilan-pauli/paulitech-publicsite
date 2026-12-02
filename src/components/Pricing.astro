@@ -9,6 +9,7 @@ interface Offer {
 	terms: string;
 	subject: string;
 	action: string;
+	id: string;
 }
 
 const offers: Offer[] = [
@@ -23,20 +24,22 @@ const offers: Offer[] = [
 		price: '$125/hour',
 		terms: 'billed in 30-minute increments',
 		subject: 'Advisory',
-		action: 'Book advisory time by email',
+		action: 'Email about Advisory',
+		id: 'offer-advisory',
 	},
 	{
 		name: 'Quote Review',
 		summary: 'An independent check before you sign a software, IT or agency contract.',
 		includes: [
 			'Hidden recurring costs and lock-in',
-			'Architecture and security risks',
+			'Design and security risks',
 			'A 1–2 page plain-English summary',
 		],
 		price: '$350–$500',
-		terms: 'flat, per review',
+		terms: 'flat, per review; attach the quote to your email',
 		subject: 'Quote Review',
-		action: 'Send a quote for review',
+		action: 'Email about Quote Review',
+		id: 'offer-quote-review',
 	},
 	{
 		name: 'Projects',
@@ -45,7 +48,8 @@ const offers: Offer[] = [
 		price: 'Quoted',
 		terms: 'per project, in milestones',
 		subject: 'Project',
-		action: 'Describe your project',
+		action: 'Email about Projects',
+		id: 'offer-projects',
 	},
 	{
 		name: 'Setup',
@@ -53,13 +57,14 @@ const offers: Offer[] = [
 		includes: [
 			'Domain registered in your name and locked',
 			'Business email on Google Workspace or Microsoft 365',
-			'Email authentication so messages reach inboxes',
+			'Email settings that keep your messages out of spam',
 			'Onboarding on your phone and computer',
 		],
 		price: '$300–$450',
 		terms: 'one time',
 		subject: 'Setup',
-		action: 'Email about setup',
+		action: 'Email about Setup',
+		id: 'offer-setup',
 	},
 ];
 
@@ -78,7 +83,7 @@ const mailto = (subject: string) =>
 
 		<ul class="mt-14 border-t border-rule">
 			{offers.map((o) => (
-				<li class="offer grid gap-5 border-b border-rule py-9 lg:grid-cols-[minmax(0,13rem)_minmax(0,1fr)_minmax(0,15rem)] lg:gap-12">
+				<li id={o.id} class="offer grid gap-5 border-b border-rule py-9 lg:grid-cols-[minmax(0,13rem)_minmax(0,1fr)_minmax(0,15rem)] lg:gap-12">
 					<h3 class="corp text-[1.05rem] text-paper">{o.name}</h3>
 					<div>
 						<p class="leading-relaxed text-paper">{o.summary}</p>
