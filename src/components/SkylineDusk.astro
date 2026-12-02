@@ -1,9 +1,15 @@
 ---
 interface Props {
 	class?: string;
+	/** Crop of the 1600x560 scene, e.g. to reprise one part of it. */
+	viewBox?: string;
+	/** A reprise: windows render already lit and the SVG is decorative (aria-hidden). */
+	reprise?: boolean;
 }
 
-const { class: className = '' } = Astro.props;
+const { class: className = '', viewBox = '0 0 1600 560', reprise = false } = Astro.props;
+// Gradient ids are document-global, so a second instance on the page needs its own.
+const uid = reprise ? 'skyline-reprise' : 'skyline';
 
 // Seeded so the skyline renders identically on every build.
 function mulberry32(seed: number) {
@@ -168,31 +174,32 @@ const neonRipples = neonXs.flatMap((x) => {
 ---
 
 <svg
-	class={className}
-	viewBox="0 0 1600 560"
+	class:list={[className, { 'is-reprise': reprise }]}
+	viewBox={viewBox}
 	preserveAspectRatio="xMidYMax slice"
-	role="img"
-	aria-label="Illustration of the Saskatoon riverfront skyline at dusk, with lit office towers and the truss bridge over the South Saskatchewan River."
+	role={reprise ? undefined : 'img'}
+	aria-hidden={reprise ? 'true' : undefined}
+	aria-label={reprise ? undefined : "Illustration of the Saskatoon riverfront skyline at dusk, with lit office towers and the truss bridge over the South Saskatchewan River."}
 >
 	<defs>
-		<linearGradient id="sky-haze" x1="0" y1="0" x2="0" y2="1">
+		<linearGradient id={`${uid}-sky-haze`} x1="0" y1="0" x2="0" y2="1">
 			<stop offset="0" stop-color="#161c29" stop-opacity="0" />
 			<stop offset="0.55" stop-color="#3a3944" stop-opacity="0.45" />
 			<stop offset="0.7" stop-color="#7a5038" stop-opacity="0.55" />
 			<stop offset="0.79" stop-color="#c4783a" stop-opacity="0.6" />
 		</linearGradient>
-		<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+		<linearGradient id={`${uid}-glass`} x1="0" y1="0" x2="0" y2="1">
 			<stop offset="0" stop-color="#2c3548" />
 			<stop offset="0.6" stop-color="#111722" />
 			<stop offset="1" stop-color="#0a0e15" />
 		</linearGradient>
-		<linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+		<linearGradient id={`${uid}-river`} x1="0" y1="0" x2="0" y2="1">
 			<stop offset="0" stop-color="#11151f" />
 			<stop offset="1" stop-color="#05070b" />
 		</linearGradient>
 	</defs>
 
-	<rect x="0" y="0" width="1600" height="440" fill="url(#sky-haze)" />
+	<rect x="0" y="0" width="1600" height="440" fill={`url(#${uid}-sky-haze)`} />
 
 	<g fill="#1a1f2b">
 		<path d="M0 404 L0 380 L60 380 L60 372 L130 372 L130 384 L180 384 L180 366 L230 366 L230 400 Z" />
@@ -215,7 +222,7 @@ const neonRipples = neonXs.flatMap((x) => {
 		<rect x="120" y="340" width="268" height="100" />
 		<rect x="440" y="340" width="236" height="100" />
 	</g>
-	<path d="M1050 440 V62 H1086 V34 H1204 V62 H1240 V440 Z" fill="url(#glass)" />
+	<path d="M1050 440 V62 H1086 V34 H1204 V62 H1240 V440 Z" fill={`url(#${uid}-glass)`} />
 	<g fill="none" stroke="#2b3345" stroke-width="1">
 		<path d="M1050 440 V62 H1086 V34 H1204 V62 H1240 V440" />
 		<path d="M1244 440 V224 H1340 V196 H1412" />
@@ -249,7 +256,7 @@ const neonRipples = neonXs.flatMap((x) => {
 		{Array.from({ length: 22 }, (_, i) => <circle cx={30 + i * 74} cy="444" r="1.6" />)}
 	</g>
 
-	<rect x="0" y="450" width="1600" height="110" fill="url(#river)" />
+	<rect x="0" y="450" width="1600" height="110" fill={`url(#${uid}-river)`} />
 	<g fill="#ffb45c">
 		{ripples.map((d) => <rect x={d.x.toFixed(1)} y={d.y} width={d.w.toFixed(1)} height="1.4" opacity={d.o} />)}
 	</g>
@@ -287,6 +294,10 @@ const neonRipples = neonXs.flatMap((x) => {
 		to {
 			opacity: 0.95;
 		}
+	}
+	.is-reprise .pane {
+		animation: none;
+		opacity: 0.95;
 	}
 	@media (prefers-reduced-motion: reduce) {
 		.pane {
